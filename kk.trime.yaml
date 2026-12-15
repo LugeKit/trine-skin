@@ -17,7 +17,7 @@ height:
   4: &jpgd4 48 #主键盘
   5: &jpgd5 39.5 #符号键盘
   6: &hgap 4 #键盘横缝大小
-  7: &sgap 12 #键盘竖缝大小
+  7: &sgap 8 #键盘竖缝大小
 
 #键盘高度
 round_corner:
@@ -41,6 +41,8 @@ style:
   comment_text_size: 10 #编码提示字号
   hanb_font: hanb.ttf #扩充字体
   horizontal_gap: *hgap #键水平间距
+  keyboard_padding: 6
+  keyboard_padding_bottom: 6
   key_font: symbol.ttf #键盘字体
   key_height: *jpgd4 #键高
   key_long_text_size: 16 #长标签字号
@@ -1112,7 +1114,7 @@ preset_keyboards:
       - {click: b, long_click: ";", swipe_down: "\\", key_back_color: bh3, key_text_color: th3}
       - {click: n, long_click: ":", key_back_color: bh3, key_text_color: th3}
       - {click: m, long_click: '(){Left}', swipe_down: "|", key_back_color: bh3, key_text_color: th3}
-      - {click: BackSpace2, label_symbol: " ", long_click: Escape, swipe_up: Clear, width: 15, key_back_color: bbs, key_text_color: tbs}
+      - {click: BackSpace2, label_symbol: " ", long_click: CancelComposing, swipe_up: Clear, width: 15, key_back_color: bbs, key_text_color: tbs}
 
       - {click: Keyboard_number, width: 12.5, key_back_color: bgn, key_text_color: tgn}
       - {click: Keyboard_bqrw, label_symbol: "简洁", long_click: "{hide_key_symbol}{hide_key_hint}", swipe_down: Color_switch, swipe_up: Color_switch, width: 12.5, key_text_size: "18", key_back_color: bgn, key_text_color: tgn}
@@ -3988,6 +3990,7 @@ preset_keys:
   Comma_en: {label: ',', commit: ',', functional: false}
   Ellipsis_en: {label: '...', commit: '...', functional: false}
   Escape: {label: 取消, functional: false, send: Escape}
+  CancelComposing: {label: 取消, functional: false, send: Control+Shift+F12}
   Home: {label: 行首, send: Home, functional: false}
   Insert: {label: 插入, send: Insert}
   Delete: {label: 删除, send: Delete, functional: false}
