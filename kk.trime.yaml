@@ -895,7 +895,7 @@ liquid_keyboard:
       - Return2
       - clipboard_window
       - liquid_keyboard_tabs
-  keyboards: [emoji, math, ascii, cn, history, symbollist, list, ids, symbol, tabs, pinyin, script_symbols, jp, grease, rusa, korea, lation, yinbiao, unit, yanwenzi, combing, emoji_full]  #tab列表
+  keyboards: [history, math, symbol, unit, list, emoji, yanwenzi, tabs]  #tab列表
   tabs:
     name: 更多
     type: TABS
@@ -903,6 +903,7 @@ liquid_keyboard:
     name: 常用
     type: HISTORY
   emoji:
+    name: 表情
     type: SINGLE
     keys: "🙂😂🤣😆🙃😅🥺😎👀🙈🙉🙊☹😑😄🤐😨😱🌚🌝🤔❤💔🌹💣👌👍😣😥😮🙄😏😕😯😪😫😴😌🤑😉😋😎😍😘😚😛😜😝😒😓😔😲😷🤒😇🤓🤗🤕🙁😖😞😟😤😢😭😦😧😨😩😬😰😳😵😡😠☝✌🖕👎🙏🤘👏💪💋☘🍀🌸☕🍵🍺🍻🍦🍬🍚🍜🍲🍖🎂💤"
   emoji_full:
@@ -1072,7 +1073,7 @@ tool_bar:
     action: Zenkaku_Hankaku
 
   # 右侧按钮列表（从右向左排列）
-  buttons: [ *hide_button, *emoji_button, *clipboard_button, *ascii_mode_button, *full_shape_button ]
+  buttons: [ *hide_button, *clipboard_button, *ascii_mode_button, *full_shape_button ]
 
 #键盘布局
 preset_keyboards:
@@ -1293,132 +1294,92 @@ preset_keyboards:
       - {click: Return, long_click: Menu, width: 16, key_back_color: benter, key_text_color: tenter}
 
   bqrw1:
-    author: "风花絮"
-    name: 表情键1
+    author: "kk"
+    name: 表情1
     ascii_mode: 0
-    width: 10
-    height: *jpgd1
+    width: 13.5
+    height: 44
     keys:
-    - {label: '🙂', click: Keyboard_bqrw1, height: 26, key_back_color: benter, key_text_color: tenter}
-    - {label: '🌼', click: Keyboard_bqhc1, key_back_color: bgn, key_text_color: tgn}
-    - {label: '🎂', click: Keyboard_bqpt1, key_back_color: bgn, key_text_color: tgn}
-    - {label: '🚖', click: Keyboard_bqlx1, key_back_color: bgn, key_text_color: tgn}
-    - {label: '🎉', click: Keyboard_bqhd1, key_back_color: bgn, key_text_color: tgn}
-    - {label: '🔌', click: Keyboard_bqkj1, key_back_color: bgn, key_text_color: tgn}
-    - {label: '🔶', click: Keyboard_bqqt1, key_back_color: bgn, key_text_color: tgn}
-    - {label: '🇨🇳', click: Keyboard_bqqz1, key_back_color: bgn, key_text_color: tgn}
-    - {label: '#!?', click: Keyboard_bqfh1, key_back_color: bgn, key_text_color: tgn}
-    - {label: '下页', click: Keyboard_bqrw2, key_text_size: "14"}
-    - {click: '😀'}
-    - {click: '😁'}
-    - {click: '😂'}
-    - {click: '😃'}
-    - {click: '😄'}
-    - {click: '😅'}
-    - {click: '😆'}
-    - {click: '😉'}
-    - {click: '😊'}
-    - {click: '😋'}
-    - {click: '😎'}
-    - {click: '😍'}
-    - {click: '😘'}
-    - {click: '😗'}
-    - {click: '😙'}
-    - {click: '😚'}
-    - {click: '☺'}
-    - {click: '🙂'}
-    - {click: '🤗'}
-    - {click: '😇'}
-    - {click: '🤓'}
-    - {click: '🤔'}
-    - {click: '😐'}
-    - {click: '😑'}
-    - {click: '😶'}
-    - {click: '🙄'}
-    - {click: '😏'}
-    - {click: '😣'}
-    - {click: '😥'}
-    - {click: '😮'}
-    - {click: '🤐'}
-    - {click: '😯'}
-    - {click: '😪'}
-    - {click: '😫'}
-    - {click: '😴'}
-    - {click: '😌'}
-    - {click: '😛'}
-    - {click: '😜'}
-    - {click: '😝'}
-    - {click: '😒'}
-    - {click: Keyboard_default, width: 17, key_text_size: "14", key_back_color: benter, key_text_color: tenter}
-    - {label: '中文', click: Keyboard_bqsy1, width: 16.5, key_text_size: "14", key_back_color: bgn, key_text_color: tgn}
-    - {label: '英文', click: Keyboard_bqsy2, width: 16.5, key_text_size: "14", key_back_color: bgn, key_text_color: tgn}
-    - {label: '表情', click: Keyboard_bqsy3, width: 16.5, key_text_size: "14", key_back_color: benter, key_text_color: tenter}
-    - {label: '颜文', click: Keyboard_bqsy4, width: 16.5, key_text_size: "14", key_back_color: bgn, key_text_color: tgn}
-    - {click: BackSpace, width: 17, key_text_size: "14", key_back_color: benter, key_text_color: tenter}
+      - {click: Keyboard_bqrw1, height: 32, width: 16.7, key_text_size: "18", key_back_color: benter, key_text_color: tenter}
+      - {click: Keyboard_bqhd1, width: 16.7, key_text_size: "18", key_back_color: bgn, key_text_color: tgn}
+      - {click: Keyboard_bqhc1, width: 16.6, key_text_size: "18", key_back_color: bgn, key_text_color: tgn}
+      - {click: Keyboard_bqpt1, width: 16.7, key_text_size: "18", key_back_color: bgn, key_text_color: tgn}
+      - {click: Keyboard_bqlx1, width: 16.7, key_text_size: "18", key_back_color: bgn, key_text_color: tgn}
+      - {click: Keyboard_bqkj1, width: 16.6, key_text_size: "18", key_back_color: bgn, key_text_color: tgn}
+
+      - {click: '😀', height: 44, key_text_size: "22"}
+      - {click: '😁', key_text_size: "22"}
+      - {click: '😂', key_text_size: "22"}
+      - {click: '🤣', key_text_size: "22"}
+      - {click: '😅', key_text_size: "22"}
+      - {click: '😊', key_text_size: "22"}
+      - {click: BackSpace, label_symbol: " ", swipe_up: Clear, width: 19, key_text_size: "15", key_back_color: bbs, key_text_color: tbs}
+
+      - {click: '😍', key_text_size: "22"}
+      - {click: '🥰', key_text_size: "22"}
+      - {click: '😘', key_text_size: "22"}
+      - {click: '😋', key_text_size: "22"}
+      - {click: '😎', key_text_size: "22"}
+      - {click: '🤔', key_text_size: "22"}
+      - {click: Keyboard_bqrw_prev, width: 19, key_text_size: "15", key_back_color: bgn, key_text_color: key_symbol_color}
+
+      - {click: '😏', key_text_size: "22"}
+      - {click: '😒', key_text_size: "22"}
+      - {click: '🙄', key_text_size: "22"}
+      - {click: '😳', key_text_size: "22"}
+      - {click: '🥺', key_text_size: "22"}
+      - {click: '😭', key_text_size: "22"}
+      - {click: Keyboard_bqrw_next, width: 19, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
+
+      - {click: Keyboard_bqsy1, width: 20.25, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
+      - {click: Keyboard_bqsy2, width: 20.25, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
+      - {click: Keyboard_bqsy3, width: 20.25, key_text_size: "15", key_back_color: benter, key_text_color: tenter}
+      - {click: liquid_keyboard_more, width: 20.25, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
+      - {click: Keyboard_default, width: 19, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
 
   bqrw2:
-    author: "风花絮"
-    name: 表情键2
+    author: "kk"
+    name: 表情2
     ascii_mode: 0
-    width: 10
-    height: *jpgd1
+    width: 13.5
+    height: 44
     keys:
-    - {label: '🙂', click: Keyboard_bqrw1, height: 26, key_back_color: benter, key_text_color: tenter}
-    - {label: '🌼', click: Keyboard_bqhc1, key_back_color: bgn, key_text_color: tgn}
-    - {label: '🎂', click: Keyboard_bqpt1, key_back_color: bgn, key_text_color: tgn}
-    - {label: '🚖', click: Keyboard_bqlx1, key_back_color: bgn, key_text_color: tgn}
-    - {label: '🎉', click: Keyboard_bqhd1, key_back_color: bgn, key_text_color: tgn}
-    - {label: '🔌', click: Keyboard_bqkj1, key_back_color: bgn, key_text_color: tgn}
-    - {label: '🔶', click: Keyboard_bqqt1, key_back_color: bgn, key_text_color: tgn}
-    - {label: '🇨🇳', click: Keyboard_bqqz1, key_back_color: bgn, key_text_color: tgn}
-    - {label: '上页', click: Keyboard_bqrw1, key_text_size: "14"}
-    - {label: '下页', click: Keyboard_bqrw3, key_text_size: "14"}
-    - {click: '😓'}
-    - {click: '😔'}
-    - {click: '😕'}
-    - {click: '🙃'}
-    - {click: '🤑'}
-    - {click: '😲'}
-    - {click: '😷'}
-    - {click: '🤒'}
-    - {click: '🤕'}
-    - {click: '🙁'}
-    - {click: '😖'}
-    - {click: '😞'}
-    - {click: '😟'}
-    - {click: '😤'}
-    - {click: '😢'}
-    - {click: '😭'}
-    - {click: '😦'}
-    - {click: '😧'}
-    - {click: '😨'}
-    - {click: '😩'}
-    - {click: '😬'}
-    - {click: '😰'}
-    - {click: '😱'}
-    - {click: '😳'}
-    - {click: '😵'}
-    - {click: '😡'}
-    - {click: '😠'}
-    - {click: '😈'}
-    - {click: '👿'}
-    - {click: '👹'}
-    - {click: '👺'}
-    - {click: '💀'}
-    - {click: '☠'}
-    - {click: '👻'}
-    - {click: '👽'}
-    - {click: '👾'}
-    - {click: '🤖'}
-    - {click: '💩'}
-    - {click: '😺'}
-    - {click: '😸'}
-    - {click: Keyboard_default, width: 17, key_text_size: "14", key_back_color: benter, key_text_color: tenter}
-    - {label: '中文', click: Keyboard_bqsy1, width: 16.5, key_text_size: "14", key_back_color: bgn, key_text_color: tgn}
-    - {label: '英文', click: Keyboard_bqsy2, width: 16.5, key_text_size: "14", key_back_color: bgn, key_text_color: tgn}
-    - {label: '表情', click: Keyboard_bqsy3, width: 16.5, key_text_size: "14", key_back_color: benter, key_text_color: tenter}
-    - {label: '颜文', click: Keyboard_bqsy4, width: 16.5, key_text_size: "14", key_back_color: bgn, key_text_color: tgn}
-    - {click: BackSpace, width: 17, key_text_size: "14", key_back_color: benter, key_text_color: tenter}
+      - {click: Keyboard_bqrw1, height: 32, width: 16.7, key_text_size: "18", key_back_color: benter, key_text_color: tenter}
+      - {click: Keyboard_bqhd1, width: 16.7, key_text_size: "18", key_back_color: bgn, key_text_color: tgn}
+      - {click: Keyboard_bqhc1, width: 16.6, key_text_size: "18", key_back_color: bgn, key_text_color: tgn}
+      - {click: Keyboard_bqpt1, width: 16.7, key_text_size: "18", key_back_color: bgn, key_text_color: tgn}
+      - {click: Keyboard_bqlx1, width: 16.7, key_text_size: "18", key_back_color: bgn, key_text_color: tgn}
+      - {click: Keyboard_bqkj1, width: 16.6, key_text_size: "18", key_back_color: bgn, key_text_color: tgn}
+
+      - {click: '😤', height: 44, key_text_size: "22"}
+      - {click: '😡', key_text_size: "22"}
+      - {click: '😱', key_text_size: "22"}
+      - {click: '😨', key_text_size: "22"}
+      - {click: '😰', key_text_size: "22"}
+      - {click: '😴', key_text_size: "22"}
+      - {click: BackSpace, label_symbol: " ", swipe_up: Clear, width: 19, key_text_size: "15", key_back_color: bbs, key_text_color: tbs}
+
+      - {click: '🤗', key_text_size: "22"}
+      - {click: '🤭', key_text_size: "22"}
+      - {click: '🤫', key_text_size: "22"}
+      - {click: '🤐', key_text_size: "22"}
+      - {click: '😐', key_text_size: "22"}
+      - {click: '😑', key_text_size: "22"}
+      - {click: Keyboard_bqrw_prev, width: 19, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
+
+      - {click: '🙃', key_text_size: "22"}
+      - {click: '🥳', key_text_size: "22"}
+      - {click: '🤯', key_text_size: "22"}
+      - {click: '😷', key_text_size: "22"}
+      - {click: '🤒', key_text_size: "22"}
+      - {click: '💀', key_text_size: "22"}
+      - {click: Keyboard_bqrw_next, width: 19, key_text_size: "15", key_back_color: bgn, key_text_color: key_symbol_color}
+
+      - {click: Keyboard_bqsy1, width: 20.25, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
+      - {click: Keyboard_bqsy2, width: 20.25, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
+      - {click: Keyboard_bqsy3, width: 20.25, key_text_size: "15", key_back_color: benter, key_text_color: tenter}
+      - {click: liquid_keyboard_more, width: 20.25, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
+      - {click: Keyboard_default, width: 19, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
 
   bqrw3:
     author: "风花絮"
@@ -2317,388 +2278,268 @@ preset_keyboards:
     - {click: BackSpace, width: 17, key_text_size: "14", key_back_color: benter, key_text_color: tenter}
 
   bqpt1:
-    author: "风花絮"
-    name: 表情键1
+    author: "kk"
+    name: 美食1
     ascii_mode: 0
-    width: 10
-    height: *jpgd1
+    width: 13.5
+    height: 44
     keys:
-    - {label: '🙂', click: Keyboard_bqrw1, height: 26, key_back_color: bgn, key_text_color: tgn}
-    - {label: '🌼', click: Keyboard_bqhc1, key_back_color: bgn, key_text_color: tgn}
-    - {label: '🎂', click: Keyboard_bqpt1, key_back_color: benter, key_text_color: tenter}
-    - {label: '🚖', click: Keyboard_bqlx1, key_back_color: bgn, key_text_color: tgn}
-    - {label: '🎉', click: Keyboard_bqhd1, key_back_color: bgn, key_text_color: tgn}
-    - {label: '🔌', click: Keyboard_bqkj1, key_back_color: bgn, key_text_color: tgn}
-    - {label: '🔶', click: Keyboard_bqqt1, key_back_color: bgn, key_text_color: tgn}
-    - {label: '🇨🇳', click: Keyboard_bqqz1, key_back_color: bgn, key_text_color: tgn}
-    - {label: '#!?', click: Keyboard_bqfh1, key_back_color: bgn, key_text_color: tgn}
-    - {label: '下页', click: Keyboard_bqpt2, key_text_size: "14"}
-    - {click: '🍇'}
-    - {click: '🍈'}
-    - {click: '🍉'}
-    - {click: '🍊'}
-    - {click: '🍋'}
-    - {click: '🍌'}
-    - {click: '🍍'}
-    - {click: '🍎'}
-    - {click: '🍏'}
-    - {click: '🍐'}
-    - {click: '🍑'}
-    - {click: '🍒'}
-    - {click: '🍓'}
-    - {click: '🍅'}
-    - {click: '🍆'}
-    - {click: '🌽'}
-    - {click: '🌶'}
-    - {click: '🍄'}
-    - {click: '🌰'}
-    - {click: '🍞'}
-    - {click: '🧀'}
-    - {click: '🍖'}
-    - {click: '🍗'}
-    - {click: '🍔'}
-    - {click: '🍟'}
-    - {click: '🍕'}
-    - {click: '🌭'}
-    - {click: '🌮'}
-    - {click: '🌯'}
-    - {click: '🍳'}
-    - {click: '🍲'}
-    - {click: '🍿'}
-    - {click: '🍱'}
-    - {click: '🍘'}
-    - {click: '🍙'}
-    - {click: '🍚'}
-    - {click: '🍛'}
-    - {click: '🍜'}
-    - {click: '🍝'}
-    - {click: '🍠'}
-    - {click: Keyboard_default, width: 17, key_text_size: "14", key_back_color: benter, key_text_color: tenter}
-    - {label: '中文', click: Keyboard_bqsy1, width: 16.5, key_text_size: "14", key_back_color: bgn, key_text_color: tgn}
-    - {label: '英文', click: Keyboard_bqsy2, width: 16.5, key_text_size: "14", key_back_color: bgn, key_text_color: tgn}
-    - {label: '表情', click: Keyboard_bqsy3, width: 16.5, key_text_size: "14", key_back_color: benter, key_text_color: tenter}
-    - {label: '颜文', click: Keyboard_bqsy4, width: 16.5, key_text_size: "14", key_back_color: bgn, key_text_color: tgn}
-    - {click: BackSpace, width: 17, key_text_size: "14", key_back_color: benter, key_text_color: tenter}
+      - {click: Keyboard_bqrw1, height: 32, width: 16.7, key_text_size: "18", key_back_color: bgn, key_text_color: tgn}
+      - {click: Keyboard_bqhd1, width: 16.7, key_text_size: "18", key_back_color: bgn, key_text_color: tgn}
+      - {click: Keyboard_bqhc1, width: 16.6, key_text_size: "18", key_back_color: bgn, key_text_color: tgn}
+      - {click: Keyboard_bqpt1, width: 16.7, key_text_size: "18", key_back_color: benter, key_text_color: tenter}
+      - {click: Keyboard_bqlx1, width: 16.7, key_text_size: "18", key_back_color: bgn, key_text_color: tgn}
+      - {click: Keyboard_bqkj1, width: 16.6, key_text_size: "18", key_back_color: bgn, key_text_color: tgn}
+
+      - {click: '🍔', height: 44, key_text_size: "22"}
+      - {click: '🍕', key_text_size: "22"}
+      - {click: '🍟', key_text_size: "22"}
+      - {click: '🌭', key_text_size: "22"}
+      - {click: '🍜', key_text_size: "22"}
+      - {click: '🍣', key_text_size: "22"}
+      - {click: BackSpace, label_symbol: " ", swipe_up: Clear, width: 19, key_text_size: "15", key_back_color: bbs, key_text_color: tbs}
+
+      - {click: '🍚', key_text_size: "22"}
+      - {click: '🍲', key_text_size: "22"}
+      - {click: '🍗', key_text_size: "22"}
+      - {click: '🥩', key_text_size: "22"}
+      - {click: '🥟', key_text_size: "22"}
+      - {click: '🍱', key_text_size: "22"}
+      - {click: Keyboard_bqpt_prev, width: 19, key_text_size: "15", key_back_color: bgn, key_text_color: key_symbol_color}
+
+      - {click: '🎂', key_text_size: "22"}
+      - {click: '🍰', key_text_size: "22"}
+      - {click: '🍩', key_text_size: "22"}
+      - {click: '🍪', key_text_size: "22"}
+      - {click: '🍫', key_text_size: "22"}
+      - {click: '🍦', key_text_size: "22"}
+      - {click: Keyboard_bqpt_next, width: 19, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
+
+      - {click: Keyboard_bqsy1, width: 20.25, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
+      - {click: Keyboard_bqsy2, width: 20.25, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
+      - {click: Keyboard_bqsy3, width: 20.25, key_text_size: "15", key_back_color: benter, key_text_color: tenter}
+      - {click: liquid_keyboard_more, width: 20.25, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
+      - {click: Keyboard_default, width: 19, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
 
   bqpt2:
-    author: "风花絮"
-    name: 表情键2
+    author: "kk"
+    name: 美食2
     ascii_mode: 0
-    width: 10
-    height: *jpgd1
+    width: 13.5
+    height: 44
     keys:
-    - {label: '🙂', click: Keyboard_bqrw1, height: 26, key_back_color: bgn, key_text_color: tgn}
-    - {label: '🌼', click: Keyboard_bqhc1, key_back_color: bgn, key_text_color: tgn}
-    - {label: '🎂', click: Keyboard_bqpt1, key_back_color: benter, key_text_color: tenter}
-    - {label: '🚖', click: Keyboard_bqlx1, key_back_color: bgn, key_text_color: tgn}
-    - {label: '🎉', click: Keyboard_bqhd1, key_back_color: bgn, key_text_color: tgn}
-    - {label: '🔌', click: Keyboard_bqkj1, key_back_color: bgn, key_text_color: tgn}
-    - {label: '🔶', click: Keyboard_bqqt1, key_back_color: bgn, key_text_color: tgn}
-    - {label: '🇨🇳', click: Keyboard_bqqz1, key_back_color: bgn, key_text_color: tgn}
-    - {label: '更多', click: Keyboard_symbols, key_text_size: "14", key_back_color: bgn, key_text_color: tgn}
-    - {label: '上页', click: Keyboard_bqpt1, key_text_size: "14"}
-    - {click: '🍢'}
-    - {click: '🍣'}
-    - {click: '🍤'}
-    - {click: '🍥'}
-    - {click: '🍡'}
-    - {click: '🍦'}
-    - {click: '🍧'}
-    - {click: '🍨'}
-    - {click: '🍩'}
-    - {click: '🍪'}
-    - {click: '🎂'}
-    - {click: '🍰'}
-    - {click: '🍫'}
-    - {click: '🍬'}
-    - {click: '🍭'}
-    - {click: '🍮'}
-    - {click: '🍯'}
-    - {click: '🍼'}
-    - {click: '☕'}
-    - {click: '🍵'}
-    - {click: '🍶'}
-    - {click: '🍾'}
-    - {click: '🍷'}
-    - {click: '🍸'}
-    - {click: '🍹'}
-    - {click: '🍺'}
-    - {click: '🍻'}
-    - {click: '🍽'}
-    - {click: '🍴'}
-    - {click: '🔪'}
-    - {click: '🏺'}
-    - {width: 10}
-    - {width: 10}
-    - {width: 10}
-    - {width: 10}
-    - {width: 10}
-    - {width: 10}
-    - {width: 10}
-    - {width: 10}
-    - {width: 10}
-    - {click: Keyboard_default, width: 17, key_text_size: "14", key_back_color: benter, key_text_color: tenter}
-    - {label: '中文', click: Keyboard_bqsy1, width: 16.5, key_text_size: "14", key_back_color: bgn, key_text_color: tgn}
-    - {label: '英文', click: Keyboard_bqsy2, width: 16.5, key_text_size: "14", key_back_color: bgn, key_text_color: tgn}
-    - {label: '表情', click: Keyboard_bqsy3, width: 16.5, key_text_size: "14", key_back_color: benter, key_text_color: tenter}
-    - {label: '颜文', click: Keyboard_bqsy4, width: 16.5, key_text_size: "14", key_back_color: bgn, key_text_color: tgn}
-    - {click: BackSpace, width: 17, key_text_size: "14", key_back_color: benter, key_text_color: tenter}
+      - {click: Keyboard_bqrw1, height: 32, width: 16.7, key_text_size: "18", key_back_color: bgn, key_text_color: tgn}
+      - {click: Keyboard_bqhd1, width: 16.7, key_text_size: "18", key_back_color: bgn, key_text_color: tgn}
+      - {click: Keyboard_bqhc1, width: 16.6, key_text_size: "18", key_back_color: bgn, key_text_color: tgn}
+      - {click: Keyboard_bqpt1, width: 16.7, key_text_size: "18", key_back_color: benter, key_text_color: tenter}
+      - {click: Keyboard_bqlx1, width: 16.7, key_text_size: "18", key_back_color: bgn, key_text_color: tgn}
+      - {click: Keyboard_bqkj1, width: 16.6, key_text_size: "18", key_back_color: bgn, key_text_color: tgn}
+
+      - {click: '🍎', height: 44, key_text_size: "22"}
+      - {click: '🍊', key_text_size: "22"}
+      - {click: '🍉', key_text_size: "22"}
+      - {click: '🍓', key_text_size: "22"}
+      - {click: '🍑', key_text_size: "22"}
+      - {click: '🍒', key_text_size: "22"}
+      - {click: BackSpace, label_symbol: " ", swipe_up: Clear, width: 19, key_text_size: "15", key_back_color: bbs, key_text_color: tbs}
+
+      - {click: '🍇', key_text_size: "22"}
+      - {click: '🍌', key_text_size: "22"}
+      - {click: '🍍', key_text_size: "22"}
+      - {click: '🥑', key_text_size: "22"}
+      - {click: '🍋', key_text_size: "22"}
+      - {click: '🥝', key_text_size: "22"}
+      - {click: Keyboard_bqpt_prev, width: 19, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
+
+      - {click: '☕', key_text_size: "22"}
+      - {click: '🍵', key_text_size: "22"}
+      - {click: '🧋', key_text_size: "22"}
+      - {click: '🍺', key_text_size: "22"}
+      - {click: '🍻', key_text_size: "22"}
+      - {click: '🥂', key_text_size: "22"}
+      - {click: Keyboard_bqpt_next, width: 19, key_text_size: "15", key_back_color: bgn, key_text_color: key_symbol_color}
+
+      - {click: Keyboard_bqsy1, width: 20.25, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
+      - {click: Keyboard_bqsy2, width: 20.25, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
+      - {click: Keyboard_bqsy3, width: 20.25, key_text_size: "15", key_back_color: benter, key_text_color: tenter}
+      - {click: liquid_keyboard_more, width: 20.25, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
+      - {click: Keyboard_default, width: 19, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
 
   bqhd1:
-    author: "风花絮"
-    name: 表情键1
+    author: "kk"
+    name: 手势1
     ascii_mode: 0
-    width: 10
-    height: *jpgd1
+    width: 13.5
+    height: 44
     keys:
-    - {label: '🙂', click: Keyboard_bqrw1, height: 26, key_back_color: bgn, key_text_color: tgn}
-    - {label: '🌼', click: Keyboard_bqhc1, key_back_color: bgn, key_text_color: tgn}
-    - {label: '🎂', click: Keyboard_bqpt1, key_back_color: bgn, key_text_color: tgn}
-    - {label: '🚖', click: Keyboard_bqlx1, key_back_color: bgn, key_text_color: tgn}
-    - {label: '🎉', click: Keyboard_bqhd1, key_back_color: benter, key_text_color: tenter}
-    - {label: '🔌', click: Keyboard_bqkj1, key_back_color: bgn, key_text_color: tgn}
-    - {label: '🔶', click: Keyboard_bqqt1, key_back_color: bgn, key_text_color: tgn}
-    - {label: '🇨🇳', click: Keyboard_bqqz1, key_back_color: bgn, key_text_color: tgn}
-    - {label: '#!?', click: Keyboard_bqfh1, key_back_color: bgn, key_text_color: tgn}
-    - {label: '下页', click: Keyboard_bqhd2, key_text_size: "14"}
-    - {click: '🎃'}
-    - {click: '🎄'}
-    - {click: '🎆'}
-    - {click: '🎇'}
-    - {click: '✨'}
-    - {click: '🎈'}
-    - {click: '🎉'}
-    - {click: '🎊'}
-    - {click: '🎋'}
-    - {click: '🎍'}
-    - {click: '🎎'}
-    - {click: '🎏'}
-    - {click: '🎐'}
-    - {click: '🎑'}
-    - {click: '🎀'}
-    - {click: '🎁'}
-    - {click: '🎗'}
-    - {click: '🎟'}
-    - {click: '🎫'}
-    - {click: '🎖'}
-    - {click: '🏆'}
-    - {click: '🏅'}
-    - {click: '⚽'}
-    - {click: '⚾'}
-    - {click: '🏀'}
-    - {click: '🏐'}
-    - {click: '🏈'}
-    - {click: '🏉'}
-    - {click: '🎾'}
-    - {click: '🎱'}
-    - {click: '🎳'}
-    - {click: '🏏'}
-    - {click: '🏑'}
-    - {click: '🏒'}
-    - {click: '🏓'}
-    - {click: '🏸'}
-    - {click: '⛳'}
-    - {click: '🏌'}
-    - {click: '⛸'}
-    - {click: '🎣'}
-    - {click: Keyboard_default, width: 17, key_text_size: "14", key_back_color: benter, key_text_color: tenter}
-    - {label: '中文', click: Keyboard_bqsy1, width: 16.5, key_text_size: "14", key_back_color: bgn, key_text_color: tgn}
-    - {label: '英文', click: Keyboard_bqsy2, width: 16.5, key_text_size: "14", key_back_color: bgn, key_text_color: tgn}
-    - {label: '表情', click: Keyboard_bqsy3, width: 16.5, key_text_size: "14", key_back_color: benter, key_text_color: tenter}
-    - {label: '颜文', click: Keyboard_bqsy4, width: 16.5, key_text_size: "14", key_back_color: bgn, key_text_color: tgn}
-    - {click: BackSpace, width: 17, key_text_size: "14", key_back_color: benter, key_text_color: tenter}
+      - {click: Keyboard_bqrw1, height: 32, width: 16.7, key_text_size: "18", key_back_color: bgn, key_text_color: tgn}
+      - {click: Keyboard_bqhd1, width: 16.7, key_text_size: "18", key_back_color: benter, key_text_color: tenter}
+      - {click: Keyboard_bqhc1, width: 16.6, key_text_size: "18", key_back_color: bgn, key_text_color: tgn}
+      - {click: Keyboard_bqpt1, width: 16.7, key_text_size: "18", key_back_color: bgn, key_text_color: tgn}
+      - {click: Keyboard_bqlx1, width: 16.7, key_text_size: "18", key_back_color: bgn, key_text_color: tgn}
+      - {click: Keyboard_bqkj1, width: 16.6, key_text_size: "18", key_back_color: bgn, key_text_color: tgn}
+
+      - {click: '👍', height: 44, key_text_size: "22"}
+      - {click: '👎', key_text_size: "22"}
+      - {click: '👌', key_text_size: "22"}
+      - {click: '🙏', key_text_size: "22"}
+      - {click: '👏', key_text_size: "22"}
+      - {click: '🤝', key_text_size: "22"}
+      - {click: BackSpace, label_symbol: " ", swipe_up: Clear, width: 19, key_text_size: "15", key_back_color: bbs, key_text_color: tbs}
+
+      - {click: '💪', key_text_size: "22"}
+      - {click: '🙌', key_text_size: "22"}
+      - {click: '👋', key_text_size: "22"}
+      - {click: '🤙', key_text_size: "22"}
+      - {click: '🤞', key_text_size: "22"}
+      - {click: '🤟', key_text_size: "22"}
+      - {click: Keyboard_bqhd_prev, width: 19, key_text_size: "15", key_back_color: bgn, key_text_color: key_symbol_color}
+
+      - {click: '❤', key_text_size: "22"}
+      - {click: '💔', key_text_size: "22"}
+      - {click: '💕', key_text_size: "22"}
+      - {click: '💖', key_text_size: "22"}
+      - {click: '💯', key_text_size: "22"}
+      - {click: '🔥', key_text_size: "22"}
+      - {click: Keyboard_bqhd_next, width: 19, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
+
+      - {click: Keyboard_bqsy1, width: 20.25, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
+      - {click: Keyboard_bqsy2, width: 20.25, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
+      - {click: Keyboard_bqsy3, width: 20.25, key_text_size: "15", key_back_color: benter, key_text_color: tenter}
+      - {click: liquid_keyboard_more, width: 20.25, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
+      - {click: Keyboard_default, width: 19, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
 
   bqhd2:
-    author: "风花絮"
-    name: 表情键2
+    author: "kk"
+    name: 手势2
     ascii_mode: 0
-    width: 10
-    height: *jpgd1
+    width: 13.5
+    height: 44
     keys:
-    - {label: '🙂', click: Keyboard_bqrw1, height: 26, key_back_color: bgn, key_text_color: tgn}
-    - {label: '🌼', click: Keyboard_bqhc1, key_back_color: bgn, key_text_color: tgn}
-    - {label: '🎂', click: Keyboard_bqpt1, key_back_color: bgn, key_text_color: tgn}
-    - {label: '🚖', click: Keyboard_bqlx1, key_back_color: bgn, key_text_color: tgn}
-    - {label: '🎉', click: Keyboard_bqhd1, key_back_color: benter, key_text_color: tenter}
-    - {label: '🔌', click: Keyboard_bqkj1, key_back_color: bgn, key_text_color: tgn}
-    - {label: '🔶', click: Keyboard_bqqt1, key_back_color: bgn, key_text_color: tgn}
-    - {label: '🇨🇳', click: Keyboard_bqqz1, key_back_color: bgn, key_text_color: tgn}
-    - {label: '更多', click: Keyboard_symbols, key_text_size: "14", key_back_color: bgn, key_text_color: tgn}
-    - {label: '上页', click: Keyboard_bqhd1, key_text_size: "14"}
-    - {click: '🎽'}
-    - {click: '🎿'}
-    - {click: '⛷'}
-    - {click: '🏂'}
-    - {click: '🏄'}
-    - {click: '🏇'}
-    - {click: '🏊'}
-    - {click: '⛹'}
-    - {click: '🏋'}
-    - {click: '🚴'}
-    - {click: '🚵'}
-    - {click: '🏎'}
-    - {click: '🏍'}
-    - {click: '🎯'}
-    - {click: '🎮'}
-    - {click: '🕹'}
-    - {click: '🎲'}
-    - {click: '♠'}
-    - {click: '♥'}
-    - {click: '♦'}
-    - {click: '♣'}
-    - {click: '🃏'}
-    - {click: '🀄'}
-    - {click: '🎴'}
-    - {width: 10}
-    - {width: 10}
-    - {width: 10}
-    - {width: 10}
-    - {width: 10}
-    - {width: 10}
-    - {width: 10}
-    - {width: 10}
-    - {width: 10}
-    - {width: 10}
-    - {width: 10}
-    - {width: 10}
-    - {width: 10}
-    - {width: 10}
-    - {width: 10}
-    - {width: 10}
-    - {click: Keyboard_default, width: 17, key_text_size: "14", key_back_color: benter, key_text_color: tenter}
-    - {label: '中文', click: Keyboard_bqsy1, width: 16.5, key_text_size: "14", key_back_color: bgn, key_text_color: tgn}
-    - {label: '英文', click: Keyboard_bqsy2, width: 16.5, key_text_size: "14", key_back_color: bgn, key_text_color: tgn}
-    - {label: '表情', click: Keyboard_bqsy3, width: 16.5, key_text_size: "14", key_back_color: benter, key_text_color: tenter}
-    - {label: '颜文', click: Keyboard_bqsy4, width: 16.5, key_text_size: "14", key_back_color: bgn, key_text_color: tgn}
-    - {click: BackSpace, width: 17, key_text_size: "14", key_back_color: benter, key_text_color: tenter}
+      - {click: Keyboard_bqrw1, height: 32, width: 16.7, key_text_size: "18", key_back_color: bgn, key_text_color: tgn}
+      - {click: Keyboard_bqhd1, width: 16.7, key_text_size: "18", key_back_color: benter, key_text_color: tenter}
+      - {click: Keyboard_bqhc1, width: 16.6, key_text_size: "18", key_back_color: bgn, key_text_color: tgn}
+      - {click: Keyboard_bqpt1, width: 16.7, key_text_size: "18", key_back_color: bgn, key_text_color: tgn}
+      - {click: Keyboard_bqlx1, width: 16.7, key_text_size: "18", key_back_color: bgn, key_text_color: tgn}
+      - {click: Keyboard_bqkj1, width: 16.6, key_text_size: "18", key_back_color: bgn, key_text_color: tgn}
+
+      - {click: '👀', height: 44, key_text_size: "22"}
+      - {click: '🙈', key_text_size: "22"}
+      - {click: '🙉', key_text_size: "22"}
+      - {click: '🙊', key_text_size: "22"}
+      - {click: '🤦', key_text_size: "22"}
+      - {click: '🤷', key_text_size: "22"}
+      - {click: BackSpace, label_symbol: " ", swipe_up: Clear, width: 19, key_text_size: "15", key_back_color: bbs, key_text_color: tbs}
+
+      - {click: '💁', key_text_size: "22"}
+      - {click: '🙋', key_text_size: "22"}
+      - {click: '🙇', key_text_size: "22"}
+      - {click: '💃', key_text_size: "22"}
+      - {click: '🕺', key_text_size: "22"}
+      - {click: '🏃', key_text_size: "22"}
+      - {click: Keyboard_bqhd_prev, width: 19, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
+
+      - {click: '💢', key_text_size: "22"}
+      - {click: '💥', key_text_size: "22"}
+      - {click: '💫', key_text_size: "22"}
+      - {click: '💦', key_text_size: "22"}
+      - {click: '💤', key_text_size: "22"}
+      - {click: '💬', key_text_size: "22"}
+      - {click: Keyboard_bqhd_next, width: 19, key_text_size: "15", key_back_color: bgn, key_text_color: key_symbol_color}
+
+      - {click: Keyboard_bqsy1, width: 20.25, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
+      - {click: Keyboard_bqsy2, width: 20.25, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
+      - {click: Keyboard_bqsy3, width: 20.25, key_text_size: "15", key_back_color: benter, key_text_color: tenter}
+      - {click: liquid_keyboard_more, width: 20.25, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
+      - {click: Keyboard_default, width: 19, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
 
   bqhc1:
-    author: "风花絮"
-    name: 表情键1
+    author: "kk"
+    name: 自然1
     ascii_mode: 0
-    width: 10
-    height: *jpgd1
+    width: 13.5
+    height: 44
     keys:
-    - {label: '🙂', click: Keyboard_bqrw1, height: 26, key_back_color: bgn, key_text_color: tgn}
-    - {label: '🌼', click: Keyboard_bqhc1, key_back_color: benter, key_text_color: tenter}
-    - {label: '🎂', click: Keyboard_bqpt1, key_back_color: bgn, key_text_color: tgn}
-    - {label: '🚖', click: Keyboard_bqlx1, key_back_color: bgn, key_text_color: tgn}
-    - {label: '🎉', click: Keyboard_bqhd1, key_back_color: bgn, key_text_color: tgn}
-    - {label: '🔌', click: Keyboard_bqkj1, key_back_color: bgn, key_text_color: tgn}
-    - {label: '🔶', click: Keyboard_bqqt1, key_back_color: bgn, key_text_color: tgn}
-    - {label: '🇨🇳', click: Keyboard_bqqz1, key_back_color: bgn, key_text_color: tgn}
-    - {label: '#!?', click: Keyboard_bqfh1, key_back_color: bgn, key_text_color: tgn}
-    - {label: '下页', click: Keyboard_bqhc2, key_text_size: "14"}
-    - {click: '🐵'}
-    - {click: '🐒'}
-    - {click: '🐶'}
-    - {click: '🐕'}
-    - {click: '🐩'}
-    - {click: '🐺'}
-    - {click: '🐱'}
-    - {click: '🐈'}
-    - {click: '🦁'}
-    - {click: '🐯'}
-    - {click: '🐅'}
-    - {click: '🐆'}
-    - {click: '🐴'}
-    - {click: '🐎'}
-    - {click: '🦄'}
-    - {click: '🐮'}
-    - {click: '🐂'}
-    - {click: '🐃'}
-    - {click: '🐄'}
-    - {click: '🐷'}
-    - {click: '🐖'}
-    - {click: '🐗'}
-    - {click: '🐽'}
-    - {click: '🐏'}
-    - {click: '🐑'}
-    - {click: '🐐'}
-    - {click: '🐪'}
-    - {click: '🐫'}
-    - {click: '🐘'}
-    - {click: '🐭'}
-    - {click: '🐁'}
-    - {click: '🐀'}
-    - {click: '🐹'}
-    - {click: '🐰'}
-    - {click: '🐇'}
-    - {click: '🐿'}
-    - {click: '🐻'}
-    - {click: '🐨'}
-    - {click: '🐼'}
-    - {click: '🐾'}
-    - {click: Keyboard_default, width: 17, key_text_size: "14", key_back_color: benter, key_text_color: tenter}
-    - {label: '中文', click: Keyboard_bqsy1, width: 16.5, key_text_size: "14", key_back_color: bgn, key_text_color: tgn}
-    - {label: '英文', click: Keyboard_bqsy2, width: 16.5, key_text_size: "14", key_back_color: bgn, key_text_color: tgn}
-    - {label: '表情', click: Keyboard_bqsy3, width: 16.5, key_text_size: "14", key_back_color: benter, key_text_color: tenter}
-    - {label: '颜文', click: Keyboard_bqsy4, width: 16.5, key_text_size: "14", key_back_color: bgn, key_text_color: tgn}
-    - {click: BackSpace, width: 17, key_text_size: "14", key_back_color: benter, key_text_color: tenter}
+      - {click: Keyboard_bqrw1, height: 32, width: 16.7, key_text_size: "18", key_back_color: bgn, key_text_color: tgn}
+      - {click: Keyboard_bqhd1, width: 16.7, key_text_size: "18", key_back_color: bgn, key_text_color: tgn}
+      - {click: Keyboard_bqhc1, width: 16.6, key_text_size: "18", key_back_color: benter, key_text_color: tenter}
+      - {click: Keyboard_bqpt1, width: 16.7, key_text_size: "18", key_back_color: bgn, key_text_color: tgn}
+      - {click: Keyboard_bqlx1, width: 16.7, key_text_size: "18", key_back_color: bgn, key_text_color: tgn}
+      - {click: Keyboard_bqkj1, width: 16.6, key_text_size: "18", key_back_color: bgn, key_text_color: tgn}
+
+      - {click: '🐶', height: 44, key_text_size: "22"}
+      - {click: '🐱', key_text_size: "22"}
+      - {click: '🐭', key_text_size: "22"}
+      - {click: '🐹', key_text_size: "22"}
+      - {click: '🐰', key_text_size: "22"}
+      - {click: '🦊', key_text_size: "22"}
+      - {click: BackSpace, label_symbol: " ", swipe_up: Clear, width: 19, key_text_size: "15", key_back_color: bbs, key_text_color: tbs}
+
+      - {click: '🐻', key_text_size: "22"}
+      - {click: '🐼', key_text_size: "22"}
+      - {click: '🐨', key_text_size: "22"}
+      - {click: '🐯', key_text_size: "22"}
+      - {click: '🦁', key_text_size: "22"}
+      - {click: '🐮', key_text_size: "22"}
+      - {click: Keyboard_bqhc_prev, width: 19, key_text_size: "15", key_back_color: bgn, key_text_color: key_symbol_color}
+
+      - {click: '🐷', key_text_size: "22"}
+      - {click: '🐸', key_text_size: "22"}
+      - {click: '🐵', key_text_size: "22"}
+      - {click: '🐔', key_text_size: "22"}
+      - {click: '🐧', key_text_size: "22"}
+      - {click: '🦄', key_text_size: "22"}
+      - {click: Keyboard_bqhc_next, width: 19, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
+
+      - {click: Keyboard_bqsy1, width: 20.25, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
+      - {click: Keyboard_bqsy2, width: 20.25, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
+      - {click: Keyboard_bqsy3, width: 20.25, key_text_size: "15", key_back_color: benter, key_text_color: tenter}
+      - {click: liquid_keyboard_more, width: 20.25, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
+      - {click: Keyboard_default, width: 19, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
 
   bqhc2:
-    author: "风花絮"
-    name: 表情键2
+    author: "kk"
+    name: 自然2
     ascii_mode: 0
-    width: 10
-    height: *jpgd1
+    width: 13.5
+    height: 44
     keys:
-    - {label: '🙂', click: Keyboard_bqrw1, height: 26, key_back_color: bgn, key_text_color: tgn}
-    - {label: '🌼', click: Keyboard_bqhc1, key_back_color: benter, key_text_color: tenter}
-    - {label: '🎂', click: Keyboard_bqpt1, key_back_color: bgn, key_text_color: tgn}
-    - {label: '🚖', click: Keyboard_bqlx1, key_back_color: bgn, key_text_color: tgn}
-    - {label: '🎉', click: Keyboard_bqhd1, key_back_color: bgn, key_text_color: tgn}
-    - {label: '🔌', click: Keyboard_bqkj1, key_back_color: bgn, key_text_color: tgn}
-    - {label: '🔶', click: Keyboard_bqqt1, key_back_color: bgn, key_text_color: tgn}
-    - {label: '🇨🇳', click: Keyboard_bqqz1, key_back_color: bgn, key_text_color: tgn}
-    - {label: '上页', click: Keyboard_bqhc1, key_text_size: "14"}
-    - {label: '下页', click: Keyboard_bqhc3, key_text_size: "14"}
-    - {click: '🦃'}
-    - {click: '🐔'}
-    - {click: '🐓'}
-    - {click: '🐣'}
-    - {click: '🐤'}
-    - {click: '🐥'}
-    - {click: '🐦'}
-    - {click: '🐧'}
-    - {click: '🕊'}
-    - {click: '🐸'}
-    - {click: '🐊'}
-    - {click: '🐢'}
-    - {click: '🐍'}
-    - {click: '🐲'}
-    - {click: '🐉'}
-    - {click: '🐳'}
-    - {click: '🐋'}
-    - {click: '🐬'}
-    - {click: '🐟'}
-    - {click: '🐠'}
-    - {click: '🐡'}
-    - {click: '🐙'}
-    - {click: '🐚'}
-    - {click: '🦀'}
-    - {click: '🐌'}
-    - {click: '🐛'}
-    - {click: '🐜'}
-    - {click: '🐝'}
-    - {click: '🐞'}
-    - {click: '🕷'}
-    - {click: '🕸'}
-    - {click: '🦂'}
-    - {click: '💐'}
-    - {click: '🌸'}
-    - {click: '💮'}
-    - {click: '🏵'}
-    - {click: '🌹'}
-    - {click: '🌺'}
-    - {click: '🌻'}
-    - {click: '🌼'}
-    - {click: Keyboard_default, width: 17, key_text_size: "14", key_back_color: benter, key_text_color: tenter}
-    - {label: '中文', click: Keyboard_bqsy1, width: 16.5, key_text_size: "14", key_back_color: bgn, key_text_color: tgn}
-    - {label: '英文', click: Keyboard_bqsy2, width: 16.5, key_text_size: "14", key_back_color: bgn, key_text_color: tgn}
-    - {label: '表情', click: Keyboard_bqsy3, width: 16.5, key_text_size: "14", key_back_color: benter, key_text_color: tenter}
-    - {label: '颜文', click: Keyboard_bqsy4, width: 16.5, key_text_size: "14", key_back_color: bgn, key_text_color: tgn}
-    - {click: BackSpace, width: 17, key_text_size: "14", key_back_color: benter, key_text_color: tenter}
+      - {click: Keyboard_bqrw1, height: 32, width: 16.7, key_text_size: "18", key_back_color: bgn, key_text_color: tgn}
+      - {click: Keyboard_bqhd1, width: 16.7, key_text_size: "18", key_back_color: bgn, key_text_color: tgn}
+      - {click: Keyboard_bqhc1, width: 16.6, key_text_size: "18", key_back_color: benter, key_text_color: tenter}
+      - {click: Keyboard_bqpt1, width: 16.7, key_text_size: "18", key_back_color: bgn, key_text_color: tgn}
+      - {click: Keyboard_bqlx1, width: 16.7, key_text_size: "18", key_back_color: bgn, key_text_color: tgn}
+      - {click: Keyboard_bqkj1, width: 16.6, key_text_size: "18", key_back_color: bgn, key_text_color: tgn}
+
+      - {click: '🌸', height: 44, key_text_size: "22"}
+      - {click: '🌹', key_text_size: "22"}
+      - {click: '🌻', key_text_size: "22"}
+      - {click: '🌷', key_text_size: "22"}
+      - {click: '🍀', key_text_size: "22"}
+      - {click: '🌿', key_text_size: "22"}
+      - {click: BackSpace, label_symbol: " ", swipe_up: Clear, width: 19, key_text_size: "15", key_back_color: bbs, key_text_color: tbs}
+
+      - {click: '🌵', key_text_size: "22"}
+      - {click: '🌲', key_text_size: "22"}
+      - {click: '🍁', key_text_size: "22"}
+      - {click: '🍂', key_text_size: "22"}
+      - {click: '🌈', key_text_size: "22"}
+      - {click: '⭐', key_text_size: "22"}
+      - {click: Keyboard_bqhc_prev, width: 19, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
+
+      - {click: '🌞', key_text_size: "22"}
+      - {click: '🌙', key_text_size: "22"}
+      - {click: '⛅', key_text_size: "22"}
+      - {click: '⚡', key_text_size: "22"}
+      - {click: '💧', key_text_size: "22"}
+      - {click: '🌊', key_text_size: "22"}
+      - {click: Keyboard_bqhc_next, width: 19, key_text_size: "15", key_back_color: bgn, key_text_color: key_symbol_color}
+
+      - {click: Keyboard_bqsy1, width: 20.25, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
+      - {click: Keyboard_bqsy2, width: 20.25, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
+      - {click: Keyboard_bqsy3, width: 20.25, key_text_size: "15", key_back_color: benter, key_text_color: tenter}
+      - {click: liquid_keyboard_more, width: 20.25, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
+      - {click: Keyboard_default, width: 19, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
 
   bqhc3:
     author: "风花絮"
@@ -2765,132 +2606,92 @@ preset_keyboards:
     - {click: BackSpace, width: 17, key_text_size: "14", key_back_color: benter, key_text_color: tenter}
 
   bqlx1:
-    author: "风花絮"
-    name: 表情键1
+    author: "kk"
+    name: 出行1
     ascii_mode: 0
-    width: 10
-    height: *jpgd1
+    width: 13.5
+    height: 44
     keys:
-    - {label: '🙂', click: Keyboard_bqrw1, height: 26, key_back_color: bgn, key_text_color: tgn}
-    - {label: '🌼', click: Keyboard_bqhc1, key_back_color: bgn, key_text_color: tgn}
-    - {label: '🎂', click: Keyboard_bqpt1, key_back_color: bgn, key_text_color: tgn}
-    - {label: '🚖', click: Keyboard_bqlx1, key_back_color: benter, key_text_color: tenter}
-    - {label: '🎉', click: Keyboard_bqhd1, key_back_color: bgn, key_text_color: tgn}
-    - {label: '🔌', click: Keyboard_bqkj1, key_back_color: bgn, key_text_color: tgn}
-    - {label: '🔶', click: Keyboard_bqqt1, key_back_color: bgn, key_text_color: tgn}
-    - {label: '🇨🇳', click: Keyboard_bqqz1, key_back_color: bgn, key_text_color: tgn}
-    - {label: '#!?', click: Keyboard_bqfh1, key_back_color: bgn, key_text_color: tgn}
-    - {label: '下页', click: Keyboard_bqlx2, key_text_size: "14"}
-    - {click: '🌍'}
-    - {click: '🌎'}
-    - {click: '🌏'}
-    - {click: '🌐'}
-    - {click: '🗺'}
-    - {click: '🗾'}
-    - {click: '🏔'}
-    - {click: '⛰'}
-    - {click: '🌋'}
-    - {click: '🗻'}
-    - {click: '🏕'}
-    - {click: '🏖'}
-    - {click: '🏜'}
-    - {click: '🏝'}
-    - {click: '🏞'}
-    - {click: '🏟'}
-    - {click: '🏛'}
-    - {click: '🏗'}
-    - {click: '🏘'}
-    - {click: '🏙'}
-    - {click: '🏚'}
-    - {click: '🏠'}
-    - {click: '🏡'}
-    - {click: '🏢'}
-    - {click: '🏣'}
-    - {click: '🏤'}
-    - {click: '🏥'}
-    - {click: '🏦'}
-    - {click: '🏨'}
-    - {click: '🏩'}
-    - {click: '🏪'}
-    - {click: '🏫'}
-    - {click: '🏬'}
-    - {click: '🏭'}
-    - {click: '🏯'}
-    - {click: '🏰'}
-    - {click: '💒'}
-    - {click: '🗼'}
-    - {click: '🗽'}
-    - {click: '⛪'}
-    - {click: Keyboard_default, width: 17, key_text_size: "14", key_back_color: benter, key_text_color: tenter}
-    - {label: '中文', click: Keyboard_bqsy1, width: 16.5, key_text_size: "14", key_back_color: bgn, key_text_color: tgn}
-    - {label: '英文', click: Keyboard_bqsy2, width: 16.5, key_text_size: "14", key_back_color: bgn, key_text_color: tgn}
-    - {label: '表情', click: Keyboard_bqsy3, width: 16.5, key_text_size: "14", key_back_color: benter, key_text_color: tenter}
-    - {label: '颜文', click: Keyboard_bqsy4, width: 16.5, key_text_size: "14", key_back_color: bgn, key_text_color: tgn}
-    - {click: BackSpace, width: 17, key_text_size: "14", key_back_color: benter, key_text_color: tenter}
+      - {click: Keyboard_bqrw1, height: 32, width: 16.7, key_text_size: "18", key_back_color: bgn, key_text_color: tgn}
+      - {click: Keyboard_bqhd1, width: 16.7, key_text_size: "18", key_back_color: bgn, key_text_color: tgn}
+      - {click: Keyboard_bqhc1, width: 16.6, key_text_size: "18", key_back_color: bgn, key_text_color: tgn}
+      - {click: Keyboard_bqpt1, width: 16.7, key_text_size: "18", key_back_color: bgn, key_text_color: tgn}
+      - {click: Keyboard_bqlx1, width: 16.7, key_text_size: "18", key_back_color: benter, key_text_color: tenter}
+      - {click: Keyboard_bqkj1, width: 16.6, key_text_size: "18", key_back_color: bgn, key_text_color: tgn}
+
+      - {click: '🚗', height: 44, key_text_size: "22"}
+      - {click: '🚕', key_text_size: "22"}
+      - {click: '🚌', key_text_size: "22"}
+      - {click: '🚇', key_text_size: "22"}
+      - {click: '🚄', key_text_size: "22"}
+      - {click: '🚀', key_text_size: "22"}
+      - {click: BackSpace, label_symbol: " ", swipe_up: Clear, width: 19, key_text_size: "15", key_back_color: bbs, key_text_color: tbs}
+
+      - {click: '🚲', key_text_size: "22"}
+      - {click: '🛵', key_text_size: "22"}
+      - {click: '⛵', key_text_size: "22"}
+      - {click: '🚢', key_text_size: "22"}
+      - {click: '🚁', key_text_size: "22"}
+      - {click: '🛸', key_text_size: "22"}
+      - {click: Keyboard_bqlx_prev, width: 19, key_text_size: "15", key_back_color: bgn, key_text_color: key_symbol_color}
+
+      - {click: '🏠', key_text_size: "22"}
+      - {click: '🏢', key_text_size: "22"}
+      - {click: '🏨', key_text_size: "22"}
+      - {click: '🏥', key_text_size: "22"}
+      - {click: '🏫', key_text_size: "22"}
+      - {click: '🌍', key_text_size: "22"}
+      - {click: Keyboard_bqlx_next, width: 19, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
+
+      - {click: Keyboard_bqsy1, width: 20.25, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
+      - {click: Keyboard_bqsy2, width: 20.25, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
+      - {click: Keyboard_bqsy3, width: 20.25, key_text_size: "15", key_back_color: benter, key_text_color: tenter}
+      - {click: liquid_keyboard_more, width: 20.25, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
+      - {click: Keyboard_default, width: 19, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
 
   bqlx2:
-    author: "风花絮"
-    name: 表情键2
+    author: "kk"
+    name: 出行2
     ascii_mode: 0
-    width: 10
-    height: *jpgd1
+    width: 13.5
+    height: 44
     keys:
-    - {label: '🙂', click: Keyboard_bqrw1, height: 26, key_back_color: bgn, key_text_color: tgn}
-    - {label: '🌼', click: Keyboard_bqhc1, key_back_color: bgn, key_text_color: tgn}
-    - {label: '🎂', click: Keyboard_bqpt1, key_back_color: bgn, key_text_color: tgn}
-    - {label: '🚖', click: Keyboard_bqlx1, key_back_color: benter, key_text_color: tenter}
-    - {label: '🎉', click: Keyboard_bqhd1, key_back_color: bgn, key_text_color: tgn}
-    - {label: '🔌', click: Keyboard_bqkj1, key_back_color: bgn, key_text_color: tgn}
-    - {label: '🔶', click: Keyboard_bqqt1, key_back_color: bgn, key_text_color: tgn}
-    - {label: '🇨🇳', click: Keyboard_bqqz1, key_back_color: bgn, key_text_color: tgn}
-    - {label: '上页', click: Keyboard_bqlx1, key_text_size: "14"}
-    - {label: '下页', click: Keyboard_bqlx3, key_text_size: "14"}
-    - {click: '🕌'}
-    - {click: '🕍'}
-    - {click: '⛩'}
-    - {click: '🕋'}
-    - {click: '⛲'}
-    - {click: '⛺'}
-    - {click: '🌁'}
-    - {click: '🌃'}
-    - {click: '🌄'}
-    - {click: '🌅'}
-    - {click: '🌆'}
-    - {click: '🌇'}
-    - {click: '🌉'}
-    - {click: '♨'}
-    - {click: '🌌'}
-    - {click: '🎠'}
-    - {click: '🎡'}
-    - {click: '🎢'}
-    - {click: '💈'}
-    - {click: '🎪'}
-    - {click: '🎭'}
-    - {click: '🖼'}
-    - {click: '🎨'}
-    - {click: '🎰'}
-    - {click: '🚂'}
-    - {click: '🚃'}
-    - {click: '🚄'}
-    - {click: '🚅'}
-    - {click: '🚆'}
-    - {click: '🚇'}
-    - {click: '🚈'}
-    - {click: '🚉'}
-    - {click: '🚊'}
-    - {click: '🚝'}
-    - {click: '🚞'}
-    - {click: '🚋'}
-    - {click: '🚌'}
-    - {click: '🚍'}
-    - {click: '🚎'}
-    - {click: '🚏'}
-    - {click: Keyboard_default, width: 17, key_text_size: "14", key_back_color: benter, key_text_color: tenter}
-    - {label: '中文', click: Keyboard_bqsy1, width: 16.5, key_text_size: "14", key_back_color: bgn, key_text_color: tgn}
-    - {label: '英文', click: Keyboard_bqsy2, width: 16.5, key_text_size: "14", key_back_color: bgn, key_text_color: tgn}
-    - {label: '表情', click: Keyboard_bqsy3, width: 16.5, key_text_size: "14", key_back_color: benter, key_text_color: tenter}
-    - {label: '颜文', click: Keyboard_bqsy4, width: 16.5, key_text_size: "14", key_back_color: bgn, key_text_color: tgn}
-    - {click: BackSpace, width: 17, key_text_size: "14", key_back_color: benter, key_text_color: tenter}
+      - {click: Keyboard_bqrw1, height: 32, width: 16.7, key_text_size: "18", key_back_color: bgn, key_text_color: tgn}
+      - {click: Keyboard_bqhd1, width: 16.7, key_text_size: "18", key_back_color: bgn, key_text_color: tgn}
+      - {click: Keyboard_bqhc1, width: 16.6, key_text_size: "18", key_back_color: bgn, key_text_color: tgn}
+      - {click: Keyboard_bqpt1, width: 16.7, key_text_size: "18", key_back_color: bgn, key_text_color: tgn}
+      - {click: Keyboard_bqlx1, width: 16.7, key_text_size: "18", key_back_color: benter, key_text_color: tenter}
+      - {click: Keyboard_bqkj1, width: 16.6, key_text_size: "18", key_back_color: bgn, key_text_color: tgn}
+
+      - {click: '🌅', height: 44, key_text_size: "22"}
+      - {click: '🌃', key_text_size: "22"}
+      - {click: '🌆', key_text_size: "22"}
+      - {click: '🌉', key_text_size: "22"}
+      - {click: '🌋', key_text_size: "22"}
+      - {click: '🗻', key_text_size: "22"}
+      - {click: BackSpace, label_symbol: " ", swipe_up: Clear, width: 19, key_text_size: "15", key_back_color: bbs, key_text_color: tbs}
+
+      - {click: '🎡', key_text_size: "22"}
+      - {click: '🎢', key_text_size: "22"}
+      - {click: '🎪', key_text_size: "22"}
+      - {click: '🗽', key_text_size: "22"}
+      - {click: '🗼', key_text_size: "22"}
+      - {click: '🏰', key_text_size: "22"}
+      - {click: Keyboard_bqlx_prev, width: 19, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
+
+      - {click: '⏰', key_text_size: "22"}
+      - {click: '⏳', key_text_size: "22"}
+      - {click: '📅', key_text_size: "22"}
+      - {click: '📍', key_text_size: "22"}
+      - {click: '🧭', key_text_size: "22"}
+      - {click: '🧳', key_text_size: "22"}
+      - {click: Keyboard_bqlx_next, width: 19, key_text_size: "15", key_back_color: bgn, key_text_color: key_symbol_color}
+
+      - {click: Keyboard_bqsy1, width: 20.25, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
+      - {click: Keyboard_bqsy2, width: 20.25, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
+      - {click: Keyboard_bqsy3, width: 20.25, key_text_size: "15", key_back_color: benter, key_text_color: tenter}
+      - {click: liquid_keyboard_more, width: 20.25, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
+      - {click: Keyboard_default, width: 19, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
 
   bqlx3:
     author: "风花絮"
@@ -3149,132 +2950,92 @@ preset_keyboards:
     - {click: BackSpace, width: 17, key_text_size: "14", key_back_color: benter, key_text_color: tenter}
 
   bqkj1:
-    author: "风花絮"
-    name: 表情键1
+    author: "kk"
+    name: 庆典1
     ascii_mode: 0
-    width: 10
-    height: *jpgd1
+    width: 13.5
+    height: 44
     keys:
-    - {label: '🙂', click: Keyboard_bqrw1, height: 26, key_back_color: bgn, key_text_color: tgn}
-    - {label: '🌼', click: Keyboard_bqhc1, key_back_color: bgn, key_text_color: tgn}
-    - {label: '🎂', click: Keyboard_bqpt1, key_back_color: bgn, key_text_color: tgn}
-    - {label: '🚖', click: Keyboard_bqlx1, key_back_color: bgn, key_text_color: tgn}
-    - {label: '🎉', click: Keyboard_bqhd1, key_back_color: bgn, key_text_color: tgn}
-    - {label: '🔌', click: Keyboard_bqkj1, key_back_color: benter, key_text_color: tenter}
-    - {label: '🔶', click: Keyboard_bqqt1, key_back_color: bgn, key_text_color: tgn}
-    - {label: '🇨🇳', click: Keyboard_bqqz1, key_back_color: bgn, key_text_color: tgn}
-    - {label: '#!?', click: Keyboard_bqfh1, key_back_color: bgn, key_text_color: tgn}
-    - {label: '下页', click: Keyboard_bqkj2, key_text_size: "14"}
-    - {click: '🔇'}
-    - {click: '🔈'}
-    - {click: '🔉'}
-    - {click: '🔊'}
-    - {click: '📢'}
-    - {click: '📣'}
-    - {click: '📯'}
-    - {click: '🔔'}
-    - {click: '🔕'}
-    - {click: '🎼'}
-    - {click: '🎵'}
-    - {click: '🎶'}
-    - {click: '🎙'}
-    - {click: '🎚'}
-    - {click: '🎛'}
-    - {click: '🎤'}
-    - {click: '🎧'}
-    - {click: '📻'}
-    - {click: '🎷'}
-    - {click: '🎸'}
-    - {click: '🎹'}
-    - {click: '🎺'}
-    - {click: '🎻'}
-    - {click: '📱'}
-    - {click: '📲'}
-    - {click: '☎'}
-    - {click: '📞'}
-    - {click: '📟'}
-    - {click: '📠'}
-    - {click: '🔋'}
-    - {click: '🔌'}
-    - {click: '💻'}
-    - {click: '🖥'}
-    - {click: '🖨'}
-    - {click: '⌨'}
-    - {click: '🖱'}
-    - {click: '🖲'}
-    - {click: '💽'}
-    - {click: '💾'}
-    - {click: '💿'}
-    - {click: Keyboard_default, width: 17, key_text_size: "14", key_back_color: benter, key_text_color: tenter}
-    - {label: '中文', click: Keyboard_bqsy1, width: 16.5, key_text_size: "14", key_back_color: bgn, key_text_color: tgn}
-    - {label: '英文', click: Keyboard_bqsy2, width: 16.5, key_text_size: "14", key_back_color: bgn, key_text_color: tgn}
-    - {label: '表情', click: Keyboard_bqsy3, width: 16.5, key_text_size: "14", key_back_color: benter, key_text_color: tenter}
-    - {label: '颜文', click: Keyboard_bqsy4, width: 16.5, key_text_size: "14", key_back_color: bgn, key_text_color: tgn}
-    - {click: BackSpace, width: 17, key_text_size: "14", key_back_color: benter, key_text_color: tenter}
+      - {click: Keyboard_bqrw1, height: 32, width: 16.7, key_text_size: "18", key_back_color: bgn, key_text_color: tgn}
+      - {click: Keyboard_bqhd1, width: 16.7, key_text_size: "18", key_back_color: bgn, key_text_color: tgn}
+      - {click: Keyboard_bqhc1, width: 16.6, key_text_size: "18", key_back_color: bgn, key_text_color: tgn}
+      - {click: Keyboard_bqpt1, width: 16.7, key_text_size: "18", key_back_color: bgn, key_text_color: tgn}
+      - {click: Keyboard_bqlx1, width: 16.7, key_text_size: "18", key_back_color: bgn, key_text_color: tgn}
+      - {click: Keyboard_bqkj1, width: 16.6, key_text_size: "18", key_back_color: benter, key_text_color: tenter}
+
+      - {click: '🎉', height: 44, key_text_size: "22"}
+      - {click: '🎊', key_text_size: "22"}
+      - {click: '🎈', key_text_size: "22"}
+      - {click: '🎁', key_text_size: "22"}
+      - {click: '🏆', key_text_size: "22"}
+      - {click: '🥇', key_text_size: "22"}
+      - {click: BackSpace, label_symbol: " ", swipe_up: Clear, width: 19, key_text_size: "15", key_back_color: bbs, key_text_color: tbs}
+
+      - {click: '📱', key_text_size: "22"}
+      - {click: '💻', key_text_size: "22"}
+      - {click: '📷', key_text_size: "22"}
+      - {click: '🎧', key_text_size: "22"}
+      - {click: '🎮', key_text_size: "22"}
+      - {click: '🎬', key_text_size: "22"}
+      - {click: Keyboard_bqkj_prev, width: 19, key_text_size: "15", key_back_color: bgn, key_text_color: key_symbol_color}
+
+      - {click: '🎵', key_text_size: "22"}
+      - {click: '🎤', key_text_size: "22"}
+      - {click: '📚', key_text_size: "22"}
+      - {click: '📝', key_text_size: "22"}
+      - {click: '📌', key_text_size: "22"}
+      - {click: '💡', key_text_size: "22"}
+      - {click: Keyboard_bqkj_next, width: 19, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
+
+      - {click: Keyboard_bqsy1, width: 20.25, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
+      - {click: Keyboard_bqsy2, width: 20.25, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
+      - {click: Keyboard_bqsy3, width: 20.25, key_text_size: "15", key_back_color: benter, key_text_color: tenter}
+      - {click: liquid_keyboard_more, width: 20.25, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
+      - {click: Keyboard_default, width: 19, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
 
   bqkj2:
-    author: "风花絮"
-    name: 表情键2
+    author: "kk"
+    name: 庆典2
     ascii_mode: 0
-    width: 10
-    height: *jpgd1
+    width: 13.5
+    height: 44
     keys:
-    - {label: '🙂', click: Keyboard_bqrw1, height: 34, key_back_color: bgn, key_text_color: tgn}
-    - {label: '🌼', click: Keyboard_bqhc1, key_back_color: bgn, key_text_color: tgn}
-    - {label: '🎂', click: Keyboard_bqpt1, key_back_color: bgn, key_text_color: tgn}
-    - {label: '🚖', click: Keyboard_bqlx1, key_back_color: bgn, key_text_color: tgn}
-    - {label: '🎉', click: Keyboard_bqhd1, key_back_color: bgn, key_text_color: tgn}
-    - {label: '🔌', click: Keyboard_bqkj1, key_back_color: benter, key_text_color: tenter}
-    - {label: '🔶', click: Keyboard_bqqt1, key_back_color: bgn, key_text_color: tgn}
-    - {label: '🇨🇳', click: Keyboard_bqqz1, key_back_color: bgn, key_text_color: tgn}
-    - {label: '上页', click: Keyboard_bqkj1, key_text_size: "14"}
-    - {label: '下页', click: Keyboard_bqkj3, key_text_size: "14"}
-    - {click: '📀'}
-    - {click: '🎥'}
-    - {click: '🎞'}
-    - {click: '📽'}
-    - {click: '🎬'}
-    - {click: '📺'}
-    - {click: '📷'}
-    - {click: '📸'}
-    - {click: '📹'}
-    - {click: '📼'}
-    - {click: '🔍'}
-    - {click: '🔎'}
-    - {click: '🔬'}
-    - {click: '🔭'}
-    - {click: '📡'}
-    - {click: '🕯'}
-    - {click: '💡'}
-    - {click: '🔦'}
-    - {click: '🏮'}
-    - {click: '📔'}
-    - {click: '📕'}
-    - {click: '📖'}
-    - {click: '📗'}
-    - {click: '📘'}
-    - {click: '📙'}
-    - {click: '📚'}
-    - {click: '📓'}
-    - {click: '📒'}
-    - {click: '📃'}
-    - {click: '📜'}
-    - {click: '📄'}
-    - {click: '📰'}
-    - {click: '🗞'}
-    - {click: '📑'}
-    - {click: '🔖'}
-    - {click: '🏷'}
-    - {click: '💰'}
-    - {click: '💴'}
-    - {click: '💵'}
-    - {click: '💶'}
-    - {click: Keyboard_default, width: 17, key_text_size: "14", key_back_color: benter, key_text_color: tenter}
-    - {label: '中文', click: Keyboard_bqsy1, width: 16.5, key_text_size: "14", key_back_color: bgn, key_text_color: tgn}
-    - {label: '英文', click: Keyboard_bqsy2, width: 16.5, key_text_size: "14", key_back_color: bgn, key_text_color: tgn}
-    - {label: '表情', click: Keyboard_bqsy3, width: 16.5, key_text_size: "14", key_back_color: benter, key_text_color: tenter}
-    - {label: '颜文', click: Keyboard_bqsy4, width: 16.5, key_text_size: "14", key_back_color: bgn, key_text_color: tgn}
-    - {click: BackSpace, width: 17, key_text_size: "14", key_back_color: benter, key_text_color: tenter}
+      - {click: Keyboard_bqrw1, height: 32, width: 16.7, key_text_size: "18", key_back_color: bgn, key_text_color: tgn}
+      - {click: Keyboard_bqhd1, width: 16.7, key_text_size: "18", key_back_color: bgn, key_text_color: tgn}
+      - {click: Keyboard_bqhc1, width: 16.6, key_text_size: "18", key_back_color: bgn, key_text_color: tgn}
+      - {click: Keyboard_bqpt1, width: 16.7, key_text_size: "18", key_back_color: bgn, key_text_color: tgn}
+      - {click: Keyboard_bqlx1, width: 16.7, key_text_size: "18", key_back_color: bgn, key_text_color: tgn}
+      - {click: Keyboard_bqkj1, width: 16.6, key_text_size: "18", key_back_color: benter, key_text_color: tenter}
+
+      - {click: '✅', height: 44, key_text_size: "22"}
+      - {click: '❌', key_text_size: "22"}
+      - {click: '⭕', key_text_size: "22"}
+      - {click: '❓', key_text_size: "22"}
+      - {click: '❗', key_text_size: "22"}
+      - {click: '✨', key_text_size: "22"}
+      - {click: BackSpace, label_symbol: " ", swipe_up: Clear, width: 19, key_text_size: "15", key_back_color: bbs, key_text_color: tbs}
+
+      - {click: '💰', key_text_size: "22"}
+      - {click: '💸', key_text_size: "22"}
+      - {click: '💎', key_text_size: "22"}
+      - {click: '🔑', key_text_size: "22"}
+      - {click: '🔒', key_text_size: "22"}
+      - {click: '🔔', key_text_size: "22"}
+      - {click: Keyboard_bqkj_prev, width: 19, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
+
+      - {click: '📦', key_text_size: "22"}
+      - {click: '📧', key_text_size: "22"}
+      - {click: '🔍', key_text_size: "22"}
+      - {click: '🎯', key_text_size: "22"}
+      - {click: '⚽', key_text_size: "22"}
+      - {click: '🏀', key_text_size: "22"}
+      - {click: Keyboard_bqkj_next, width: 19, key_text_size: "15", key_back_color: bgn, key_text_color: key_symbol_color}
+
+      - {click: Keyboard_bqsy1, width: 20.25, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
+      - {click: Keyboard_bqsy2, width: 20.25, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
+      - {click: Keyboard_bqsy3, width: 20.25, key_text_size: "15", key_back_color: benter, key_text_color: tenter}
+      - {click: liquid_keyboard_more, width: 20.25, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
+      - {click: Keyboard_default, width: 19, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
 
   bqkj3:
     author: "风花絮"
@@ -3469,179 +3230,148 @@ preset_keyboards:
     - {click: BackSpace, width: 17, key_text_size: "14", key_back_color: benter, key_text_color: tenter}
 
   bqfh1:
-    author: "风花絮"
-    name: 表情键1
+    author: "kk"
+    name: 中文标点1
     ascii_mode: 0
-    width: 10
-    height: *jpgd1
+    width: 13.5
     keys:
-    - {click: '，', height: 26}
-    - {click: '。'}
-    - {click: '？'}
-    - {click: '！'}
-    - {click: '：'}
-    - {click: '、'}
-    - {click: '……'}
-    - {click: '；'}
-    - {label: '更多', click: Keyboard_symbols, key_text_size: "14", key_back_color: bgn, key_text_color: tgn}
-    - {label: '下页', click: Keyboard_bqfh2, key_text_size: "14"}
-    - {click: '+'}
-    - {click: '-'}
-    - {click: '='}
-    - {click: '·'}
-    - {click: '｀'}
-    - {click: '#'}
-    - {click: '￥'}
-    - {click: '%'}
-    - {click: 'ˉ'}
-    - {click: '——'}
+      - {click: '，', key_text_size: "22"}
+      - {click: '。', key_text_size: "22"}
+      - {click: '？', key_text_size: "22"}
+      - {click: '！', key_text_size: "22"}
+      - {click: '、', key_text_size: "22"}
+      - {click: '：', key_text_size: "22"}
+      - {click: BackSpace, label_symbol: " ", swipe_up: Clear, width: 19, key_text_size: "15", key_back_color: bbs, key_text_color: tbs}
 
-    - {click: '“”{Left}'}
-    - {click: "‘’{Left}"}
-    - {click: 'ˆˇ{Left}'}
-    - {click: '（）{Left}'}
-    - {click: '〈〉{Left}'}
-    - {click: '‹›{Left}'}
-    - {click: '｛｝{Left}'}
-    - {click: '『』{Left}'}
-    - {click: '〖〗{Left}'}
-    - {click: '［］{Left}'}
-    - {click: '《》{Left}'}
-    - {click: '〔〕{Left}'}
-    - {click: '{}{Left}'}
-    - {click: '「」{Left}'}
-    - {click: '【】{Left}'}
-    - {click: '～'}
-    - {click: '@'}
-    - {click: '*'}
-    - {click: '&'}
-    - {click: '﹏'}
-    - {click: '﹋'}
-    - {click: '﹌'}
-    - {click: '︴'}
-    - {click: '々'}
-    - {click: '﹤'}
-    - {click: '｜'}
-    - {click: '‖'}
-    - {click: '‐'}
-    - {click: '￣'}
-    - {click: '¯'}
-    - {click: Keyboard_default, width: 17, key_text_size: "14", key_back_color: benter, key_text_color: tenter}
-    - {label: '中文', click: Keyboard_bqsy1, width: 16.5, key_text_size: "14", key_back_color: benter, key_text_color: tenter}
-    - {label: '英文', click: Keyboard_bqsy2, width: 16.5, key_text_size: "14", key_back_color: bgn, key_text_color: tgn}
-    - {label: '表情', click: Keyboard_bqsy3, width: 16.5, key_text_size: "14", key_back_color: bgn, key_text_color: tgn}
-    - {label: '颜文', click: Keyboard_bqsy4, width: 16.5, key_text_size: "14", key_back_color: bgn, key_text_color: tgn}
-    - {click: BackSpace, width: 17, key_text_size: "14", key_back_color: benter, key_text_color: tenter}
+      - {click: '；', key_text_size: "22"}
+      - {click: '……', key_text_size: "18"}
+      - {click: '——', key_text_size: "18"}
+      - {click: '～', key_text_size: "22"}
+      - {click: '·', key_text_size: "22"}
+      - {click: '￥', key_text_size: "22"}
+      - {click: Keyboard_bqfh_cn_prev, width: 19, key_text_size: "15", key_back_color: bgn, key_text_color: key_symbol_color}
+
+      - {label: '“”', click: '“”{Left}', key_text_size: "18"}
+      - {label: "‘’", click: "‘’{Left}", key_text_size: "18"}
+      - {label: '（）', click: '（）{Left}', key_text_size: "18"}
+      - {label: '【】', click: '【】{Left}', key_text_size: "18"}
+      - {label: '《》', click: '《》{Left}', key_text_size: "18"}
+      - {label: '「」', click: '「」{Left}', key_text_size: "18"}
+      - {click: Keyboard_bqfh_cn_next, width: 19, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
+
+      - {click: Keyboard_bqsy1, width: 20.25, key_text_size: "15", key_back_color: benter, key_text_color: tenter}
+      - {click: Keyboard_bqsy2, width: 20.25, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
+      - {click: Keyboard_bqsy3, width: 20.25, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
+      - {click: liquid_keyboard_more, width: 20.25, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
+      - {click: Keyboard_default, width: 19, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
+
   bqfh2:
-    author: "风花絮"
-    name: 表情键2
+    author: "kk"
+    name: 中文标点2
     ascii_mode: 0
-    width: 10
-    height: *jpgd1
+    width: 13.5
     keys:
-    - {click: '‰', height: 26}
-    - {click: '‱'}
-    - {click: '℉'}
-    - {click: '€'}
-    - {click: '£'}
-    - {click: '¢'}
-    - {click: '¤'}
-    - {click: '₩'}
-    - {label: '更多', click: Keyboard_symbols, key_text_size: "14", key_back_color: bgn, key_text_color: tgn}
-    - {label: '上页', click: Keyboard_bqfh1, key_text_size: "14"}
-    - {click: '―'}
-    - {click: '﹨'}
-    - {click: '˜'}
-    - {click: '﹍'}
-    - {click: '﹎'}
-    - {click: '〜'}
-    - {click: '〰'}
-    - {click: '°'}
-    - {click: '℃'}
-    - {click: '〝〞'}
-    - {click: '﹙﹚{Left}', key_text_size: "14"}
-    - {click: '﹛﹜{Left}', key_text_size: "14"}
-    - {click: '﹤﹥{Left}', key_text_size: "14"}
-    - {click: '〘〙{Left}', key_text_size: "14"}
-    - {click: '︵︶{Left}', key_text_size: "14"}
-    - {click: '︷︸{Left}', key_text_size: "14"}
-    - {click: '︿﹀{Left}', key_text_size: "14"}
-    - {click: '︽︾{Left}', key_text_size: "14"}
-    - {click: '︹︺{Left}', key_text_size: "14"}
-    - {click: '︻︼{Left}', key_text_size: "14"}
-    - {click: '﹃﹄{Left}', key_text_size: "14"}
-    - {click: '〟'}
-    - {click: '〃'}
-    - {click: '﹐'}
-    - {click: '﹒'}
-    - {click: '﹑'}
-    - {click: '﹖'}
-    - {click: '﹗'}
-    - {click: '﹘'}
-    - {click: '﹔'}
-    - {click: '﹕'}
-    - {click: '﹪'}
-    - {click: '﹢'}
-    - {click: '﹣'}
-    - {click: '﹦'}
-    - {click: '﹫'}
-    - {click: '﹠'}
-    - {click: '﹩'}
-    - {click: '﹡'}
-    - {click: '﹟'}
-    - {click: Keyboard_default, width: 17, key_text_size: "14", key_back_color: benter, key_text_color: tenter}
-    - {label: '中文', click: Keyboard_bqsy1, width: 16.5, key_text_size: "14", key_back_color: benter, key_text_color: tenter}
-    - {label: '英文', click: Keyboard_bqsy2, width: 16.5, key_text_size: "14", key_back_color: bgn, key_text_color: tgn}
-    - {label: '表情', click: Keyboard_bqsy3, width: 16.5, key_text_size: "14", key_back_color: bgn, key_text_color: tgn}
-    - {label: '颜文', click: Keyboard_bqsy4, width: 16.5, key_text_size: "14", key_back_color: bgn, key_text_color: tgn}
-    - {click: BackSpace, width: 17, key_text_size: "14", key_back_color: benter, key_text_color: tenter}
+      - {label: '『』', click: '『』{Left}', key_text_size: "18"}
+      - {label: '〔〕', click: '〔〕{Left}', key_text_size: "18"}
+      - {label: '｛｝', click: '｛｝{Left}', key_text_size: "18"}
+      - {label: '［］', click: '［］{Left}', key_text_size: "18"}
+      - {label: '〈〉', click: '〈〉{Left}', key_text_size: "18"}
+      - {label: '〖〗', click: '〖〗{Left}', key_text_size: "18"}
+      - {click: BackSpace, label_symbol: " ", swipe_up: Clear, width: 19, key_text_size: "15", key_back_color: bbs, key_text_color: tbs}
+
+      - {click: '×', key_text_size: "22"}
+      - {click: '÷', key_text_size: "22"}
+      - {click: '±', key_text_size: "22"}
+      - {click: '≠', key_text_size: "22"}
+      - {click: '≈', key_text_size: "22"}
+      - {click: '≤', key_text_size: "22"}
+      - {click: Keyboard_bqfh_cn_prev, width: 19, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
+
+      - {click: '≥', key_text_size: "22"}
+      - {click: '℃', key_text_size: "20"}
+      - {click: '°', key_text_size: "22"}
+      - {click: '€', key_text_size: "22"}
+      - {click: '£', key_text_size: "22"}
+      - {click: '‰', key_text_size: "20"}
+      - {click: Keyboard_bqfh_cn_next, width: 19, key_text_size: "15", key_back_color: bgn, key_text_color: key_symbol_color}
+
+      - {click: Keyboard_bqsy1, width: 20.25, key_text_size: "15", key_back_color: benter, key_text_color: tenter}
+      - {click: Keyboard_bqsy2, width: 20.25, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
+      - {click: Keyboard_bqsy3, width: 20.25, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
+      - {click: liquid_keyboard_more, width: 20.25, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
+      - {click: Keyboard_default, width: 19, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
 
   bqfh3:
-    author: "风花絮"
-    name: 表情键3
+    author: "kk"
+    name: 英文标点1
     ascii_mode: 1
-    width: 20
-    height: *jpgd1
+    width: 13.5
     keys:
-    - {click: ',', height: 26}
-    - {click: '.'}
-    - {click: '?'}
-    - {click: '!'}
-    - {label: '更多', click: Keyboard_symbols, width: 20, key_text_size: "14", key_back_color: bgn, key_text_color: tgn}
-    - {click: ':'}
-    - {click: '/'}
-    - {click: '@'}
-    - {click: ';'}
-    - {click: '…'}
+      - {click: ',', key_text_size: "22"}
+      - {click: '.', key_text_size: "22"}
+      - {click: '?', key_text_size: "22"}
+      - {click: '!', key_text_size: "22"}
+      - {click: ':', key_text_size: "22"}
+      - {click: ';', key_text_size: "22"}
+      - {click: BackSpace, label_symbol: " ", swipe_up: Clear, width: 19, key_text_size: "15", key_back_color: bbs, key_text_color: tbs}
 
-    - {click: '"'}
-    - {click: "'"}
-    - {click: '~'}
-    - {click: '*'}
-    - {click: '&'}
+      - {click: '"', key_text_size: "22"}
+      - {click: "'", key_text_size: "22"}
+      - {label: '()', click: '(){Left}', key_text_size: "18"}
+      - {label: '[]', click: '[]{Left}', key_text_size: "18"}
+      - {label: '{}', click: '{}{Left}', key_text_size: "18"}
+      - {label: '<>', click: '<>{Left}', key_text_size: "18"}
+      - {click: Keyboard_bqfh_en_prev, width: 19, key_text_size: "15", key_back_color: bgn, key_text_color: key_symbol_color}
 
-    - {click: '^'}
-    - {click: '$'}
-    - {click: '\'}
-    - {click: '|'}
-    - {click: '#'}
+      - {click: '/', key_text_size: "22"}
+      - {click: '-', key_text_size: "22"}
+      - {click: '_', key_text_size: "22"}
+      - {click: '+', key_text_size: "22"}
+      - {click: '=', key_text_size: "22"}
+      - {click: '@', key_text_size: "22"}
+      - {click: Keyboard_bqfh_en_next, width: 19, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
 
-    - {click: '(){Left}', width: 10}
-    - {click: '<>{Left}', width: 10}
-    - {click: '{}{Left}', width: 10}
-    - {click: '[]{Left}', width: 10}
-    - {click: '`', width: 10}
-    - {click: '%', width: 10}
-    - {click: '+', width: 10}
-    - {click: '-', width: 10}
-    - {click: '=', width: 20}
+      - {click: Keyboard_bqsy1, width: 20.25, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
+      - {click: Keyboard_bqsy2, width: 20.25, key_text_size: "15", key_back_color: benter, key_text_color: tenter}
+      - {click: Keyboard_bqsy3, width: 20.25, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
+      - {click: liquid_keyboard_more, width: 20.25, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
+      - {click: Keyboard_default, width: 19, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
 
-    - {click: Keyboard_default, width: 17, key_text_size: "14", key_back_color: benter, key_text_color: tenter}
-    - {label: '中文', click: Keyboard_bqsy1, width: 16.5, key_text_size: "14", key_back_color: bgn, key_text_color: tgn}
-    - {label: '英文', click: Keyboard_bqsy2, width: 16.5, key_text_size: "14", key_back_color: benter, key_text_color: tenter}
-    - {label: '表情', click: Keyboard_bqsy3, width: 16.5, key_text_size: "14", key_back_color: bgn, key_text_color: tgn}
-    - {label: '颜文', click: Keyboard_bqsy4, width: 16.5, key_text_size: "14", key_back_color: bgn, key_text_color: tgn}
-    - {click: BackSpace, width: 17, key_text_size: "14", key_back_color: benter, key_text_color: tenter}
+  bqfh4:
+    author: "kk"
+    name: 英文标点2
+    ascii_mode: 1
+    width: 13.5
+    keys:
+      - {click: '#', key_text_size: "22"}
+      - {click: '&', key_text_size: "22"}
+      - {click: '*', key_text_size: "22"}
+      - {click: '%', key_text_size: "22"}
+      - {click: '$', key_text_size: "22"}
+      - {click: '~', key_text_size: "22"}
+      - {click: BackSpace, label_symbol: " ", swipe_up: Clear, width: 19, key_text_size: "15", key_back_color: bbs, key_text_color: tbs}
+
+      - {click: '\', key_text_size: "22"}
+      - {click: '|', key_text_size: "22"}
+      - {click: '^', key_text_size: "22"}
+      - {click: '`', key_text_size: "22"}
+      - {click: Ellipsis_en, key_text_size: "18"}
+      - {click: '°', key_text_size: "22"}
+      - {click: Keyboard_bqfh_en_prev, width: 19, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
+
+      - {click: '(', key_text_size: "22"}
+      - {click: ')', key_text_size: "22"}
+      - {click: '[', key_text_size: "22"}
+      - {click: ']', key_text_size: "22"}
+      - {click: '{', key_text_size: "22"}
+      - {click: '}', key_text_size: "22"}
+      - {click: Keyboard_bqfh_en_next, width: 19, key_text_size: "15", key_back_color: bgn, key_text_color: key_symbol_color}
+
+      - {click: Keyboard_bqsy1, width: 20.25, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
+      - {click: Keyboard_bqsy2, width: 20.25, key_text_size: "15", key_back_color: benter, key_text_color: tenter}
+      - {click: Keyboard_bqsy3, width: 20.25, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
+      - {click: liquid_keyboard_more, width: 20.25, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
+      - {click: Keyboard_default, width: 19, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
 
   kao_happy:
     name: 颜文字键盘-开心
@@ -4036,6 +3766,7 @@ preset_keys:
   Keyboard_last_lock: { label: 返回, send: Eisu_toggle, select: .last_lock } #直接切換到下一键盘
   liquid_keyboard_exit: {label: 返回, send: FUNCTION, command: liquid_keyboard, option: "-1"}  #退出liquidkeyboard
   liquid_keyboard_switch: { label: 更多, send: FUNCTION, command: liquid_keyboard, option: "特殊" }
+  liquid_keyboard_more: { label: 更多, functional: false, send: FUNCTION, command: liquid_keyboard, option: "常用" }
   liquid_keyboard_tabs: { label: 更多, send: FUNCTION, command: liquid_keyboard, option: "更多" }
   liquid_keyboard_emoji: { label: 🙂, send: FUNCTION, command: liquid_keyboard, option: "emoji" }
   menu_keyboard: { label: 菜单, send: FUNCTION, command: menu_keyboard }
@@ -4135,24 +3866,24 @@ preset_keys:
   Keyboard_bqqz5: {label: 旗帜1, functional: false, send: Eisu_toggle, select: bqqz5}
   Keyboard_bqqz6: {label: 旗帜1, functional: false, send: Eisu_toggle, select: bqqz6}
 
-  Keyboard_bqpt1: {label: '🎂', functional: false, send: Eisu_toggle, select: bqpt1}
+  Keyboard_bqpt1: {label: '🍔', functional: false, send: Eisu_toggle, select: bqpt1}
   Keyboard_bqpt2: {label: 聚会2, functional: false, send: Eisu_toggle, select: bqpt2}
 
-  Keyboard_bqhd1: {label: '🎉', functional: false, send: Eisu_toggle, select: bqhd1}
+  Keyboard_bqhd1: {label: '👍', functional: false, send: Eisu_toggle, select: bqhd1}
   Keyboard_bqhd2: {label: 活动2, functional: false, send: Eisu_toggle, select: bqhd2}
 
-  Keyboard_bqhc1: {label: '🌼', functional: false, send: Eisu_toggle, select: bqhc1}
+  Keyboard_bqhc1: {label: '🌸', functional: false, send: Eisu_toggle, select: bqhc1}
   Keyboard_bqhc2: {label: 花草2, functional: false, send: Eisu_toggle, select: bqhc2}
   Keyboard_bqhc3: {label: 花草2, functional: false, send: Eisu_toggle, select: bqhc3}
 
-  Keyboard_bqlx1: {label: '🚖', functional: false, send: Eisu_toggle, select: bqlx1}
+  Keyboard_bqlx1: {label: '🚀', functional: false, send: Eisu_toggle, select: bqlx1}
   Keyboard_bqlx2: {label: 旅行2, functional: false, send: Eisu_toggle, select: bqlx2}
   Keyboard_bqlx3: {label: 旅行3, functional: false, send: Eisu_toggle, select: bqlx3}
   Keyboard_bqlx4: {label: 旅行4, functional: false, send: Eisu_toggle, select: bqlx4}
   Keyboard_bqlx5: {label: 旅行5, functional: false, send: Eisu_toggle, select: bqlx5}
   Keyboard_bqlx6: {label: 旅行6, functional: false, send: Eisu_toggle, select: bqlx6}
 
-  Keyboard_bqkj1: {label: '🔌', functional: false, send: Eisu_toggle, select: bqkj1}
+  Keyboard_bqkj1: {label: '🎉', functional: false, send: Eisu_toggle, select: bqkj1}
   Keyboard_bqkj2: {label: 科技2, functional: false, send: Eisu_toggle, select: bqkj2}
   Keyboard_bqkj3: {label: 科技3, functional: false, send: Eisu_toggle, select: bqkj3}
   Keyboard_bqkj4: {label: 科技4, functional: false, send: Eisu_toggle, select: bqkj4}
@@ -4162,6 +3893,22 @@ preset_keys:
   Keyboard_bqfh2: {label: "上页", functional: false, send: Eisu_toggle, select: bqfh2, key_text_size: "14"}
   Keyboard_bqfh3: {label: "上页", functional: false, send: Eisu_toggle, select: bqfh3, key_text_size: "14"}
   Keyboard_bqfh4: {label: "下页", functional: false, send: Eisu_toggle, select: bqfh4, key_text_size: "14"}
+  Keyboard_bqfh_cn_prev: {label: "上页", functional: false, send: Eisu_toggle, select: bqfh1}
+  Keyboard_bqfh_cn_next: {label: "下页", functional: false, send: Eisu_toggle, select: bqfh2}
+  Keyboard_bqfh_en_prev: {label: "上页", functional: false, send: Eisu_toggle, select: bqfh3}
+  Keyboard_bqfh_en_next: {label: "下页", functional: false, send: Eisu_toggle, select: bqfh4}
+  Keyboard_bqrw_prev: {label: "上页", functional: false, send: Eisu_toggle, select: bqrw1}
+  Keyboard_bqrw_next: {label: "下页", functional: false, send: Eisu_toggle, select: bqrw2}
+  Keyboard_bqhd_prev: {label: "上页", functional: false, send: Eisu_toggle, select: bqhd1}
+  Keyboard_bqhd_next: {label: "下页", functional: false, send: Eisu_toggle, select: bqhd2}
+  Keyboard_bqhc_prev: {label: "上页", functional: false, send: Eisu_toggle, select: bqhc1}
+  Keyboard_bqhc_next: {label: "下页", functional: false, send: Eisu_toggle, select: bqhc2}
+  Keyboard_bqpt_prev: {label: "上页", functional: false, send: Eisu_toggle, select: bqpt1}
+  Keyboard_bqpt_next: {label: "下页", functional: false, send: Eisu_toggle, select: bqpt2}
+  Keyboard_bqlx_prev: {label: "上页", functional: false, send: Eisu_toggle, select: bqlx1}
+  Keyboard_bqlx_next: {label: "下页", functional: false, send: Eisu_toggle, select: bqlx2}
+  Keyboard_bqkj_prev: {label: "上页", functional: false, send: Eisu_toggle, select: bqkj1}
+  Keyboard_bqkj_next: {label: "下页", functional: false, send: Eisu_toggle, select: bqkj2}
 
   Keyboard_bqsy1: {label: "中文", functional: false, send: Eisu_toggle, select: bqfh1, key_text_size: "14"}
   Keyboard_bqsy2: {label: "英文", functional: false, send: Eisu_toggle, select: bqfh3, key_text_size: "14"}
