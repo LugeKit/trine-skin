@@ -1072,8 +1072,15 @@ tool_bar:
       option_styles: ["ic@moon_full", "ic@moon_new"]
     action: Zenkaku_Hankaku
 
+  number_button: &number_button
+    foreground:
+      style: "数"
+      font_size: 18
+      padding: 10
+    action: Keyboard_number
+
   # 右侧按钮列表（从右向左排列）
-  buttons: [ *hide_button, *clipboard_button, *ascii_mode_button, *full_shape_button ]
+  buttons: [ *hide_button, *clipboard_button, *number_button, *ascii_mode_button ]
 
 #键盘布局
 preset_keyboards:
@@ -1096,15 +1103,15 @@ preset_keyboards:
       - {click: p, long_click: 0, key_back_color: bh1, key_text_color: th1}
 
       - {width: 5, key_back_color: bh2, key_text_color: th2}
-      - {click: a, long_click: '@', key_back_color: bh2, key_text_color: th2}
+      - {click: a, long_click: '/', key_back_color: bh2, key_text_color: th2}
       - {click: s, long_click: '=', key_back_color: bh2, key_text_color: th2}
       - {click: d, long_click: '#', key_back_color: bh2, key_text_color: th2}
       - {click: f, long_click: '$', key_back_color: bh2, key_text_color: th2}
       - {click: g, long_click: '%', swipe_down: "date_time", key_back_color: bh2, key_text_color: th2}
       - {click: h, long_click: '*', swipe_down: "+", key_back_color: bh2, key_text_color: th2}
       - {click: j, long_click: '&', swipe_down: "-", key_back_color: bh2, key_text_color: th2}
-      - {click: k, long_click: '!', swipe_down: "_", key_back_color: bh2, key_text_color: th2}
-      - {click: l, long_click: '?', swipe_down: "=", key_back_color: bh2, key_text_color: th2}
+      - {click: k, long_click: '"', swipe_down: "_", key_back_color: bh2, key_text_color: th2}
+      - {click: l, long_click: '!', swipe_down: "=", key_back_color: bh2, key_text_color: th2}
       - {width: 5, key_back_color: bh2, key_text_color: th2}
 
       - {click: Shift_L, label_symbol: " ", long_click: Shift_L, double_click: Shift_L3, composing: delimiter, width: 15, hilited_key_back_color: benter, key_back_color: bbs, key_text_color: tbs}
@@ -1117,12 +1124,12 @@ preset_keyboards:
       - {click: m, long_click: '(){Left}', swipe_down: "|", key_back_color: bh3, key_text_color: th3}
       - {click: BackSpace2, label_symbol: " ", long_click: CancelComposing, swipe_up: Clear, width: 15, key_back_color: bbs, key_text_color: tbs}
 
-      - {click: Keyboard_number, width: 12.5, key_back_color: bgn, key_text_color: tgn}
-      - {click: Keyboard_bqrw, label_symbol: "简洁", long_click: "{hide_key_symbol}{hide_key_hint}", swipe_down: Color_switch, swipe_up: Color_switch, width: 12.5, key_text_size: "18", key_back_color: bgn, key_text_color: tgn}
+      - {click: Keyboard_bqrw, label_symbol: "简洁", long_click: "{hide_key_symbol}{hide_key_hint}", swipe_down: Color_switch, swipe_up: Color_switch, width: 15, key_text_size: "18", key_back_color: bgn, key_text_color: tgn}
+      - {click: '@', key_text_size: "18", key_back_color: bh4, key_text_color: th4}
       - {click: ',', label: '，', long_click: Comma_en, key_back_color: bh4, key_text_color: th4}
       - {click: space, swipe_left: "Left", swipe_right: "Right", swipe_up: Schema_switchcn, width: 30, key_back_color: bkg, key_text_color: tkg}
       - {click: '.', label: '。', long_click: Ellipsis_en, key_back_color: bh4, key_text_color: th4}
-      - {click: '/', key_text_size: "18", key_back_color: bh4, key_text_color: th4}
+      - {click: '?', label: '？', key_text_size: "18", key_back_color: bh4, key_text_color: th4}
       - {click: Return, composing: Return1, swipe_up: Escape, width: 15, key_back_color: benter, key_text_color: tenter}
 
   letter:
@@ -1145,15 +1152,15 @@ preset_keyboards:
       - {click: p, long_click: 0, key_back_color: bh1, key_text_color: th1}
 
       - {width: 5, key_back_color: bh2, key_text_color: th2}
-      - {click: a, long_click: '@', key_back_color: bh2, key_text_color: th2}
+      - {click: a, long_click: '/', key_back_color: bh2, key_text_color: th2}
       - {click: s, long_click: '=', key_back_color: bh2, key_text_color: th2}
       - {click: d, long_click: '#', key_back_color: bh2, key_text_color: th2}
       - {click: f, long_click: '$', key_back_color: bh2, key_text_color: th2}
       - {click: g, long_click: '%', swipe_down: "date_time", key_back_color: bh2, key_text_color: th2}
       - {click: h, long_click: '*', swipe_down: "+", key_back_color: bh2, key_text_color: th2}
       - {click: j, long_click: '&', swipe_down: "-", key_back_color: bh2, key_text_color: th2}
-      - {click: k, long_click: '!', swipe_down: "_", key_back_color: bh2, key_text_color: th2}
-      - {click: l, long_click: '?', swipe_down: "=", key_back_color: bh2, key_text_color: th2}
+      - {click: k, long_click: '"', swipe_down: "_", key_back_color: bh2, key_text_color: th2}
+      - {click: l, long_click: '!', swipe_down: "=", key_back_color: bh2, key_text_color: th2}
       - {width: 5, key_back_color: bh2, key_text_color: th2}
 
       - {click: Shift_L, composing: delimiter, width: 15, hilited_key_back_color: benter, key_back_color: bbs, key_text_color: tbs}
@@ -1166,12 +1173,12 @@ preset_keyboards:
       - {click: m, long_click: '(){Left}', swipe_down: "|", key_back_color: bh3, key_text_color: th3}
       - {click: BackSpace2, label_symbol: " ", long_click: Clear, swipe_up: Clear, width: 15, key_back_color: bbs, key_text_color: tbs}
 
-      - {click: Keyboard_number, width: 12.5, key_back_color: bgn, key_text_color: tgn}
-      - {click: Keyboard_bqrw, long_click: Theme_settings, width: 12.5, key_text_size: "18", key_back_color: bgn, key_text_color: tgn}
+      - {click: Keyboard_bqrw, long_click: Theme_settings, width: 15, key_text_size: "18", key_back_color: bgn, key_text_color: tgn}
+      - {click: '@', key_text_size: "18", key_back_color: bh4, key_text_color: th4}
       - {click: ',', label: '，', key_back_color: bh4, key_text_color: th4}
       - {label: '______', click: space, swipe_left: "Left", swipe_right: "Right", swipe_up: Keyboard_fbj, width: 30, key_back_color: bkg, key_text_color: tkg}
       - {click: '.', label: '。', key_back_color: bh4, key_text_color: th4}
-      - {click: space_R2, long_click: liquid_keyboard_switch, key_text_size: "18", key_back_color: bh4, key_text_color: th4}
+      - {click: '?', label: '？', key_text_size: "18", key_back_color: bh4, key_text_color: th4}
       - {click: Return, composing: Return1, swipe_up: Escape, width: 15, key_back_color: benter, key_text_color: tenter}
 
   number:
@@ -1331,8 +1338,8 @@ preset_keyboards:
       - {click: '😭', key_text_size: "22"}
       - {click: Keyboard_bqrw_next, width: 19, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
 
-      - {click: Keyboard_bqsy1, width: 20.25, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
       - {click: Keyboard_bqsy2, width: 20.25, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
+      - {click: Keyboard_bqsy1, width: 20.25, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
       - {click: Keyboard_bqsy3, width: 20.25, key_text_size: "15", key_back_color: benter, key_text_color: tenter}
       - {click: liquid_keyboard_more, width: 20.25, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
       - {click: Keyboard_default, width: 19, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
@@ -1375,8 +1382,8 @@ preset_keyboards:
       - {click: '💀', key_text_size: "22"}
       - {click: Keyboard_bqrw_next, width: 19, key_text_size: "15", key_back_color: bgn, key_text_color: key_symbol_color}
 
-      - {click: Keyboard_bqsy1, width: 20.25, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
       - {click: Keyboard_bqsy2, width: 20.25, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
+      - {click: Keyboard_bqsy1, width: 20.25, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
       - {click: Keyboard_bqsy3, width: 20.25, key_text_size: "15", key_back_color: benter, key_text_color: tenter}
       - {click: liquid_keyboard_more, width: 20.25, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
       - {click: Keyboard_default, width: 19, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
@@ -2315,8 +2322,8 @@ preset_keyboards:
       - {click: '🍦', key_text_size: "22"}
       - {click: Keyboard_bqpt_next, width: 19, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
 
-      - {click: Keyboard_bqsy1, width: 20.25, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
       - {click: Keyboard_bqsy2, width: 20.25, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
+      - {click: Keyboard_bqsy1, width: 20.25, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
       - {click: Keyboard_bqsy3, width: 20.25, key_text_size: "15", key_back_color: benter, key_text_color: tenter}
       - {click: liquid_keyboard_more, width: 20.25, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
       - {click: Keyboard_default, width: 19, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
@@ -2359,8 +2366,8 @@ preset_keyboards:
       - {click: '🥂', key_text_size: "22"}
       - {click: Keyboard_bqpt_next, width: 19, key_text_size: "15", key_back_color: bgn, key_text_color: key_symbol_color}
 
-      - {click: Keyboard_bqsy1, width: 20.25, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
       - {click: Keyboard_bqsy2, width: 20.25, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
+      - {click: Keyboard_bqsy1, width: 20.25, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
       - {click: Keyboard_bqsy3, width: 20.25, key_text_size: "15", key_back_color: benter, key_text_color: tenter}
       - {click: liquid_keyboard_more, width: 20.25, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
       - {click: Keyboard_default, width: 19, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
@@ -2403,8 +2410,8 @@ preset_keyboards:
       - {click: '🔥', key_text_size: "22"}
       - {click: Keyboard_bqhd_next, width: 19, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
 
-      - {click: Keyboard_bqsy1, width: 20.25, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
       - {click: Keyboard_bqsy2, width: 20.25, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
+      - {click: Keyboard_bqsy1, width: 20.25, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
       - {click: Keyboard_bqsy3, width: 20.25, key_text_size: "15", key_back_color: benter, key_text_color: tenter}
       - {click: liquid_keyboard_more, width: 20.25, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
       - {click: Keyboard_default, width: 19, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
@@ -2447,8 +2454,8 @@ preset_keyboards:
       - {click: '💬', key_text_size: "22"}
       - {click: Keyboard_bqhd_next, width: 19, key_text_size: "15", key_back_color: bgn, key_text_color: key_symbol_color}
 
-      - {click: Keyboard_bqsy1, width: 20.25, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
       - {click: Keyboard_bqsy2, width: 20.25, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
+      - {click: Keyboard_bqsy1, width: 20.25, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
       - {click: Keyboard_bqsy3, width: 20.25, key_text_size: "15", key_back_color: benter, key_text_color: tenter}
       - {click: liquid_keyboard_more, width: 20.25, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
       - {click: Keyboard_default, width: 19, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
@@ -2491,8 +2498,8 @@ preset_keyboards:
       - {click: '🦄', key_text_size: "22"}
       - {click: Keyboard_bqhc_next, width: 19, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
 
-      - {click: Keyboard_bqsy1, width: 20.25, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
       - {click: Keyboard_bqsy2, width: 20.25, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
+      - {click: Keyboard_bqsy1, width: 20.25, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
       - {click: Keyboard_bqsy3, width: 20.25, key_text_size: "15", key_back_color: benter, key_text_color: tenter}
       - {click: liquid_keyboard_more, width: 20.25, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
       - {click: Keyboard_default, width: 19, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
@@ -2535,8 +2542,8 @@ preset_keyboards:
       - {click: '🌊', key_text_size: "22"}
       - {click: Keyboard_bqhc_next, width: 19, key_text_size: "15", key_back_color: bgn, key_text_color: key_symbol_color}
 
-      - {click: Keyboard_bqsy1, width: 20.25, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
       - {click: Keyboard_bqsy2, width: 20.25, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
+      - {click: Keyboard_bqsy1, width: 20.25, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
       - {click: Keyboard_bqsy3, width: 20.25, key_text_size: "15", key_back_color: benter, key_text_color: tenter}
       - {click: liquid_keyboard_more, width: 20.25, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
       - {click: Keyboard_default, width: 19, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
@@ -2643,8 +2650,8 @@ preset_keyboards:
       - {click: '🌍', key_text_size: "22"}
       - {click: Keyboard_bqlx_next, width: 19, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
 
-      - {click: Keyboard_bqsy1, width: 20.25, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
       - {click: Keyboard_bqsy2, width: 20.25, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
+      - {click: Keyboard_bqsy1, width: 20.25, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
       - {click: Keyboard_bqsy3, width: 20.25, key_text_size: "15", key_back_color: benter, key_text_color: tenter}
       - {click: liquid_keyboard_more, width: 20.25, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
       - {click: Keyboard_default, width: 19, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
@@ -2687,8 +2694,8 @@ preset_keyboards:
       - {click: '🧳', key_text_size: "22"}
       - {click: Keyboard_bqlx_next, width: 19, key_text_size: "15", key_back_color: bgn, key_text_color: key_symbol_color}
 
-      - {click: Keyboard_bqsy1, width: 20.25, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
       - {click: Keyboard_bqsy2, width: 20.25, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
+      - {click: Keyboard_bqsy1, width: 20.25, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
       - {click: Keyboard_bqsy3, width: 20.25, key_text_size: "15", key_back_color: benter, key_text_color: tenter}
       - {click: liquid_keyboard_more, width: 20.25, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
       - {click: Keyboard_default, width: 19, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
@@ -2987,8 +2994,8 @@ preset_keyboards:
       - {click: '💡', key_text_size: "22"}
       - {click: Keyboard_bqkj_next, width: 19, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
 
-      - {click: Keyboard_bqsy1, width: 20.25, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
       - {click: Keyboard_bqsy2, width: 20.25, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
+      - {click: Keyboard_bqsy1, width: 20.25, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
       - {click: Keyboard_bqsy3, width: 20.25, key_text_size: "15", key_back_color: benter, key_text_color: tenter}
       - {click: liquid_keyboard_more, width: 20.25, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
       - {click: Keyboard_default, width: 19, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
@@ -3031,8 +3038,8 @@ preset_keyboards:
       - {click: '🏀', key_text_size: "22"}
       - {click: Keyboard_bqkj_next, width: 19, key_text_size: "15", key_back_color: bgn, key_text_color: key_symbol_color}
 
-      - {click: Keyboard_bqsy1, width: 20.25, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
       - {click: Keyboard_bqsy2, width: 20.25, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
+      - {click: Keyboard_bqsy1, width: 20.25, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
       - {click: Keyboard_bqsy3, width: 20.25, key_text_size: "15", key_back_color: benter, key_text_color: tenter}
       - {click: liquid_keyboard_more, width: 20.25, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
       - {click: Keyboard_default, width: 19, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
@@ -3259,8 +3266,8 @@ preset_keyboards:
       - {label: '「」', click: '「」{Left}', key_text_size: "18"}
       - {click: Keyboard_bqfh_cn_next, width: 19, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
 
-      - {click: Keyboard_bqsy1, width: 20.25, key_text_size: "15", key_back_color: benter, key_text_color: tenter}
       - {click: Keyboard_bqsy2, width: 20.25, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
+      - {click: Keyboard_bqsy1, width: 20.25, key_text_size: "15", key_back_color: benter, key_text_color: tenter}
       - {click: Keyboard_bqsy3, width: 20.25, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
       - {click: liquid_keyboard_more, width: 20.25, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
       - {click: Keyboard_default, width: 19, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
@@ -3295,8 +3302,8 @@ preset_keyboards:
       - {click: '‰', key_text_size: "20"}
       - {click: Keyboard_bqfh_cn_next, width: 19, key_text_size: "15", key_back_color: bgn, key_text_color: key_symbol_color}
 
-      - {click: Keyboard_bqsy1, width: 20.25, key_text_size: "15", key_back_color: benter, key_text_color: tenter}
       - {click: Keyboard_bqsy2, width: 20.25, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
+      - {click: Keyboard_bqsy1, width: 20.25, key_text_size: "15", key_back_color: benter, key_text_color: tenter}
       - {click: Keyboard_bqsy3, width: 20.25, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
       - {click: liquid_keyboard_more, width: 20.25, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
       - {click: Keyboard_default, width: 19, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
@@ -3331,8 +3338,8 @@ preset_keyboards:
       - {click: '@', key_text_size: "22"}
       - {click: Keyboard_bqfh_en_next, width: 19, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
 
-      - {click: Keyboard_bqsy1, width: 20.25, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
       - {click: Keyboard_bqsy2, width: 20.25, key_text_size: "15", key_back_color: benter, key_text_color: tenter}
+      - {click: Keyboard_bqsy1, width: 20.25, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
       - {click: Keyboard_bqsy3, width: 20.25, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
       - {click: liquid_keyboard_more, width: 20.25, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
       - {click: Keyboard_default, width: 19, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
@@ -3367,8 +3374,8 @@ preset_keyboards:
       - {click: '}', key_text_size: "22"}
       - {click: Keyboard_bqfh_en_next, width: 19, key_text_size: "15", key_back_color: bgn, key_text_color: key_symbol_color}
 
-      - {click: Keyboard_bqsy1, width: 20.25, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
       - {click: Keyboard_bqsy2, width: 20.25, key_text_size: "15", key_back_color: benter, key_text_color: tenter}
+      - {click: Keyboard_bqsy1, width: 20.25, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
       - {click: Keyboard_bqsy3, width: 20.25, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
       - {click: liquid_keyboard_more, width: 20.25, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
       - {click: Keyboard_default, width: 19, key_text_size: "15", key_back_color: bgn, key_text_color: tgn}
@@ -3843,8 +3850,8 @@ preset_keys:
   Keyboard_a3: {label: "……", functional: false, send: asciicircum}
 
    # 表情键自定义
-  Keyboard_bqfh: {label: ⌘, functional: true, send: Eisu_toggle, select: bqfh1}
-  Keyboard_bqrw: {label: ⌘, functional: false, send: Eisu_toggle, select: bqfh1}
+  Keyboard_bqfh: {label: ⌘, functional: true, send: Eisu_toggle, select: bqfh3}
+  Keyboard_bqrw: {label: ⌘, functional: false, send: Eisu_toggle, select: bqfh3}
   Keyboard_bqrw1: {label: '🙂', functional: false, send: Eisu_toggle, select: bqrw1}
   Keyboard_bqrw2: {label: 人物2,functional: false, send: Eisu_toggle, select: bqrw2}
   Keyboard_bqrw3: {label: 人物3, functional: false, send: Eisu_toggle, select: bqrw3}
